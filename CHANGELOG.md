@@ -1,5 +1,12 @@
 # Changelog
 
+## Compact cable plan — 2026-11-25
+
+- Added my intended short USB-C cable with the product link to both READMEs.
+- Documented compact routing, leave-connected use and carrying-case fit as goals awaiting an actual assembly check.
+- Added a parts list, cable data requirements and a future cable-retention idea.
+- Exact product and installed-route photos are still to be added.
+
 ## Repository presentation — 2026-11-25
 
 - Reframed the project around integrated SSD storage and everyday usability.

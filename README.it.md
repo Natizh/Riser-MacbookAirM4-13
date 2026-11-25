@@ -29,6 +29,14 @@ L'obiettivo principale è lo storage integrato. Il piccolo rialzo deriva dallo s
 | **Più distanza dalla scrivania** | Il rialzo lascia più spazio rispetto al Mac appoggiato sui suoi piedini. Potrebbe favorire la dissipazione passiva, ma non ho misurato un miglioramento termico. |
 | **Un pezzo posteriore + dima rimovibile** | Mantenere semplice il montaggio e rendere più ripetibile il posizionamento al centro. |
 
+## Un cavo che non intralci
+
+Prevedo di usare [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html) per tenere Mac e SSD insieme come un unico oggetto. L'idea è farlo passare vicino al corpo del computer, lasciarlo collegato tra un utilizzo e l'altro e riporre tutto nella custodia senza un anello di cavo libero.
+
+Per un montaggio simile cercherei un **cavo dati corto, con connettore angolato o a U poco sporgente**, ma abbastanza lungo da seguire il percorso senza tirare. Un minimo di gioco vicino alle porte conta più di scegliere il cavo più corto in assoluto. Devo ancora verificare la variante scelta e lo spazio nella mia custodia.
+
+[Componenti, scelta del cavo e verifiche](docs/HARDWARE.md).
+
 ## A che punto sono
 
 | Versione | Stato |

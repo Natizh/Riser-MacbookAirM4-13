@@ -7,6 +7,9 @@ I would check the actual print before fixing it to the Mac:
 3. Position the riser temporarily and check the intended supports and front feet on a flat desk. Try typing and opening the lid to check for rocking.
 4. Connect the actual USB-C cable and check that it does not pull on the port or get trapped when moving the laptop.
 5. Confirm that the SSD can be removed again with the support in its intended position.
+6. With the chosen short cable connected, try the actual carrying case. Check that neither plug is pressed sideways and that the cable is not pinched; leave-connected use is the goal, not yet a verified result.
+
+My planned cable and the requirements for a similar compact solution are in the [hardware notes](HARDWARE.md).
 
 The centering reference is approximately **47.7 mm from each side** of the laptop. The v8 jig has upright side tabs and rear stops; their fit still needs a physical check.
 

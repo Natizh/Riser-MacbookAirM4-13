@@ -29,6 +29,14 @@ The SSD mount is the main purpose. The slight lift is a consequence of giving it
 | **More clearance above the desk** | The lift leaves more space below the Mac than resting it directly on its feet. That may help passive cooling, but I have not measured a thermal improvement. |
 | **One rear piece + removable jig** | Keep the assembly simple and make centered placement easier to repeat. |
 
+## A cable that stays out of the way
+
+I plan to use [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html) to keep the Mac and SSD together as one setup. My aim is to route it close to the body, leave it connected between uses, and put the whole assembly in my carrying case without a loose cable loop.
+
+For a similar build, I would look for a **short data cable with a low-profile angled or U-shaped connector**, long enough to follow the actual route without tension. A small amount of slack at the ports matters more than choosing the absolute shortest cable. I still need to check my selected variant's fit and the clearance inside my case.
+
+[Parts, cable selection and fit notes](docs/HARDWARE.md).
+
 ## Where the project stands
 
 | Version | What I have so far |
