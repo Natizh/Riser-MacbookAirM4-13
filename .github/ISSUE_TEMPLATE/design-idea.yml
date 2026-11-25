@@ -1,0 +1,20 @@
+name: Design idea
+description: Suggest a change to storage integration, fit or daily use
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Any measurements or examples?

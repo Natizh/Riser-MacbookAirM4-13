@@ -1,0 +1,61 @@
+name: v8 print and stability report
+description: Tell me which height you printed and whether your Mac sits steadily
+title: "[v8 test] "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for trying it. Measured heights and photos of foot contact will help me refine v8. You can answer in English or Italian."
+  - type: input
+    id: version
+    attributes:
+      label: Model file and support-pad correction / File e correzione
+      placeholder: "riser-v08-minus2mm.stl or supplied 3MF; -2 mm pads; list any changes"
+    validations:
+      required: true
+  - type: input
+    id: riser-height
+    attributes:
+      label: Measured riser height in mm / Altezza misurata del supporto
+      description: "Maximum bottom-to-top height in assembly orientation, not layer height or vertical print Z. Nominal included model: about 16.89 mm. If unmeasured, say so."
+      placeholder: "16.9 mm measured with calipers, or not measured"
+    validations:
+      required: true
+  - type: dropdown
+    id: stability
+    attributes:
+      label: Does the Mac sit steadily? / Il Mac è stabile?
+      options:
+        - "Stable without added shims / Stabile senza spessori aggiunti"
+        - "Stable only with shims or extra pads / Stabile solo con spessori"
+        - "Rocks or wobbles / Oscilla"
+        - "Not yet tested / Non ancora provato"
+    validations:
+      required: true
+  - type: textarea
+    id: contact
+    attributes:
+      label: Foot contact and added thickness / Appoggi e spessori
+      description: "Do both front feet touch the desk? Does it rock while typing or opening the lid? List shim, pad and attachment thicknesses in mm, or state none."
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Laptop, printer and material / Mac, stampante e materiale
+      placeholder: "MacBook Air 13 M4 (2025), K2 Plus, PLA, 0.4 mm nozzle"
+    validations:
+      required: true
+  - type: input
+    id: layer-height
+    attributes:
+      label: Slicer layer height / Altezza strato
+      placeholder: "0.20 mm; separate from total riser height"
+  - type: textarea
+    id: fit
+    attributes:
+      label: SSD, jig and cable fit / Accoppiamento SSD, dima e cavo
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos / Foto
+      description: "A side photo showing front-foot contact and an underside view would be especially helpful."
