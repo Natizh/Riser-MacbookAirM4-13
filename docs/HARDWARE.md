@@ -8,7 +8,7 @@ I want the SSD and cable to stay with the Mac, including when I put it away. Thi
 | SSD | Samsung Portable SSD T7, 2 TB; fitted in my v7 print. |
 | Holder | v8 rear riser and positioning jig; physical stability test pending. |
 | Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), both variants ordered and awaiting delivery. I will test both before choosing which to leave connected; exact lengths and connector dimensions will be recorded after arrival. |
-| Attachment | Removable mounting method still to be settled. |
+| Attachment | My v7 build uses double-sided tape only on the two lateral contact pads. The tape's stated heat resistance is up to **40 °C**; brand and thickness are not recorded here. |
 | Carrying case | Check my actual case with the riser, SSD and cable fitted; no universal fit claim. |
 
 ## What I would look for in a similar cable

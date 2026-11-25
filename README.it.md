@@ -6,9 +6,9 @@
 
 [English](README.md) · [File del modello](cad/v08/) · [Scelte progettuali](docs/DESIGN.md) · [Condividi una prova della v8](https://github.com/Natizh/Riser-MacbookAirM4-13/issues/new?template=fit-report.yml)
 
-![Illustrazione del supporto SSD v8 in verde petrolio su sfondo scuro](assets/hero-v08.png)
+![Illustrazione del supporto SSD con i due appoggi laterali visibili](assets/hero-lateral-pads.png)
 
-<sub>Render illustrativo ricavato dalla mesh v8 e stilizzato con AI. Geometria effettiva: <a href="assets/cad-v08-mesh.png">anteprima CAD</a>. Le foto del montaggio qui sotto saranno della v7.</sub>
+<sub>Render illustrativo con i due appoggi laterali visibili, stilizzato con AI. Geometria effettiva dei file: <a href="assets/cad-v08-mesh.png">anteprima CAD</a>. Le foto del montaggio qui sotto saranno della v7.</sub>
 
 </div>
 
@@ -28,6 +28,10 @@ L'obiettivo principale è lo storage integrato. Il piccolo rialzo deriva dallo s
 | **Aperture nel corpo** | Evitare un blocco pieno sotto Mac e SSD, lasciando passaggi per l'aria e la dispersione del calore. |
 | **Più distanza dalla scrivania** | Il rialzo lascia più spazio rispetto al Mac appoggiato sui suoi piedini. Potrebbe favorire la dissipazione passiva, ma non ho misurato un miglioramento termico. |
 | **Un pezzo posteriore + dima rimovibile** | Mantenere semplice il montaggio e rendere più ripetibile il posizionamento al centro. |
+
+## Due appoggi laterali
+
+Il Mac appoggia sulle **due fasce laterali**. Nel mio montaggio v7 ho applicato il **nastro biadesivo solo su queste due superfici di contatto**: la piattaforma centrale e le aperture restano libere. Il biadesivo che ho usato è dichiarato resistente fino a **40 °C**.
 
 ## Un cavo che non intralci
 

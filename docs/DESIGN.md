@@ -8,6 +8,12 @@ A drive on the back of the display adds mass and a lever arm to the lid and hing
 
 The rear support houses the Samsung T7 and leaves space for a short USB-C connection. I have ordered both variants of the [linked short USB-C cable](HARDWARE.md) and will test them when they arrive. The aim is a compact route close to the body so the cable can stay connected when put away; neither variant's fit has been confirmed yet.
 
+## Two lateral contacts, not a full adhesive bed
+
+The laptop bears on two lateral support pads at the ends of the riser. These are the intended mounting surfaces; the broad central platform is not a full-area adhesive bed.
+
+In my physical v7 build I used double-sided tape only on those two pads, leaving the middle and ventilation openings clear. The tape I used has a stated heat resistance of **up to 40 °C**. That figure describes the tape, not a measured operating temperature or a thermal rating for the complete assembly.
+
 ## Openings and clearance
 
 I included openings so the support would not form a completely closed block around the drive and laptop underside. The raised position also increases the gap above the desk compared with the stock feet. Both are intended to leave room for passive heat dissipation. I have no controlled temperature measurements yet, so I do not claim a cooling or performance gain.

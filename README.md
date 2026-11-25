@@ -6,9 +6,9 @@
 
 [Italiano](README.it.md) · [Model files](cad/v08/) · [Design notes](docs/DESIGN.md) · [Share a v8 test](https://github.com/Natizh/Riser-MacbookAirM4-13/issues/new?template=fit-report.yml)
 
-![Studio illustration of the v8 SSD riser in teal on a dark background](assets/hero-v08.png)
+![Studio illustration showing the riser's two lateral contact pads](assets/hero-lateral-pads.png)
 
-<sub>Illustrative studio render based on the v8 mesh, styled with AI. Actual geometry: <a href="assets/cad-v08-mesh.png">CAD preview</a>. Physical build photos below will show v7.</sub>
+<sub>Illustrative studio render showing the two lateral contact pads, styled with AI. Exact model geometry: <a href="assets/cad-v08-mesh.png">CAD preview</a>. Physical build photos below will show v7.</sub>
 
 </div>
 
@@ -28,6 +28,10 @@ The SSD mount is the main purpose. The slight lift is a consequence of giving it
 | **Openings through the body** | Avoid enclosing the underside and SSD in a solid block; leave paths for air and heat to escape. |
 | **More clearance above the desk** | The lift leaves more space below the Mac than resting it directly on its feet. That may help passive cooling, but I have not measured a thermal improvement. |
 | **One rear piece + removable jig** | Keep the assembly simple and make centered placement easier to repeat. |
+
+## Two lateral contact pads
+
+The Mac rests on the **two lateral support pads**. In my v7 build, I applied **double-sided tape only to those two contact surfaces**; the central platform and ventilation openings remain clear. The tape I used is rated for temperatures up to **40 °C**.
 
 ## A cable that stays out of the way
 

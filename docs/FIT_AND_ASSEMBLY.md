@@ -1,6 +1,11 @@
 # Fit & assembly
 
-I would check the actual print before fixing it to the Mac:
+## My v7 mounting method
+
+I used **double-sided tape only on the two lateral support pads** that contact the laptop. I did not cover the whole platform: the middle and ventilation openings stay free of adhesive. The tape I used has a stated heat resistance of **up to 40 °C**. This is the tape's rating, not a measured temperature or a validated limit for the entire assembly.
+
+For another print, I would check the fit before applying tape:
+
 
 1. Clear the SSD cavity of strings and support marks, then try the T7 without forcing it past the retaining features.
 2. Try the positioning jig against the laptop edges and check clearance around the hinge and rounded corners.
@@ -19,4 +24,4 @@ The physical v7 test needed roughly **2 mm shims beneath both front feet**. The 
 
 Please report the measured riser height, which feet touch the desk, rocking during typing, and any added pads or adhesive thickness. A side photo is especially useful.
 
-I have not settled the long-term mounting method or measured thermal performance. I am aiming for a removable attachment and keeping the SSD serviceable.
+The tape mounting describes my v7 build. Its long-term durability and the assembly's thermal performance have not been measured; SSD serviceability still needs checking in the mounted setup.
