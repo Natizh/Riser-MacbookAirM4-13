@@ -1,0 +1,62 @@
+{
+  "reference": {
+    "source_stl": "cad/v08/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.stl",
+    "source_sha256": "7803b230adb37a544b12f15f2b327b493c23b70136a8d20ae48bc07020258332",
+    "image": "assets/cad-reference.png",
+    "renderer": "Blender 4.3.2 / Cycles CPU",
+    "image_sha256": "571613c60ea5e6aac14f5df60a425628dcd52ba9652f8877ffa9f867db477f59",
+    "geometry_modifiers": [],
+    "unit_conversion_mm_to_m": 0.001,
+    "view": "top"
+  },
+  "minus1": {
+    "source_stl": "cad/v08/Raiser_v08_appoggi_ridotti_1p0mm.stl",
+    "source_sha256": "5bfc9a06fe78ee8d80059afff72c8838cc44a6b26c9297544a9df4370246745a",
+    "image": "assets/cad-v08-minus1.png",
+    "renderer": "Blender 4.3.2 / Cycles CPU",
+    "image_sha256": "f12451001c0b7d329c9e7c7df7818b96a9aaf63bbe6113f33fec03c3f3acddbc",
+    "geometry_modifiers": [],
+    "unit_conversion_mm_to_m": 0.001,
+    "view": "top"
+  },
+  "minus1p5": {
+    "source_stl": "cad/v08/Raiser_v08_appoggi_ridotti_1p5mm.stl",
+    "source_sha256": "04877c4add33cebd3820a4130b4e2723bbfada797033a09cafc6fa07cffcbd7c",
+    "image": "assets/cad-v08-minus1p5.png",
+    "renderer": "Blender 4.3.2 / Cycles CPU",
+    "image_sha256": "f76e264d2c068ca0f666100ab0d665b5a9b11c5372d3c253346a817d9b16bf60",
+    "geometry_modifiers": [],
+    "unit_conversion_mm_to_m": 0.001,
+    "view": "top"
+  },
+  "minus2": {
+    "source_stl": "cad/v08/Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl",
+    "source_sha256": "719a8464959e307d01d575e9e9fa4f1d6c982ce495c2bacd6fe301942607a7da",
+    "image": "assets/cad-v08-mesh.png",
+    "renderer": "Blender 4.3.2 / Cycles CPU",
+    "image_sha256": "33cfa31d16f42ed9a068e97cc73eb36b2e389ac553cbfdcbb2d09853b6e0f069",
+    "geometry_modifiers": [],
+    "unit_conversion_mm_to_m": 0.001,
+    "view": "top"
+  },
+  "underside": {
+    "source_stl": "cad/v08/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.stl",
+    "source_sha256": "7803b230adb37a544b12f15f2b327b493c23b70136a8d20ae48bc07020258332",
+    "image": "assets/cad-reference-underside.png",
+    "renderer": "Blender 4.3.2 / Cycles CPU",
+    "image_sha256": "cfca77e968f592368d1a1d6ab7bd80c7b09923a2c01d65e2f384ee5f25d18791",
+    "geometry_modifiers": [],
+    "unit_conversion_mm_to_m": 0.001,
+    "view": "underside"
+  },
+  "jig": {
+    "source_stl": "cad/v08/Dima_v08_battute_verticali_lati_retro.stl",
+    "source_sha256": "8fc89b8e573e64f4c7a2b896bdcd65b20b34e2b4253ddaadaa9d637956c174bb",
+    "image": "assets/cad-jig-v08.png",
+    "renderer": "Blender 4.3.2 / Cycles CPU",
+    "image_sha256": "3f5cc6a624adbba15492aa875ba139dda8896bb6b2ed44f8fd03a09beaabba99",
+    "geometry_modifiers": [],
+    "unit_conversion_mm_to_m": 0.001,
+    "view": "jig"
+  }
+}

@@ -1,15 +1,29 @@
-# v8 — latest design revision
+# v8 — height variants, original files
 
-**Physical stability test pending.** The supplied riser uses the **−2 mm support-pad correction** and has an overall mesh height of about **16.89 mm** in assembly orientation.
+All risers retain an approximately **4.40° support-plane inclination**. They differ in pad height, not angle.
 
-| File | Use |
-| --- | --- |
-| [3MF project](PIATTO_UNICO_K2Plus_v08_VERTICALE_PROTOTIPO.3mf) | Riser and upright jig, with vertical riser placement; check your machine profile and reslice. |
-| [Riser STL](riser-v08-minus2mm.stl) | Separate geometry in assembly orientation, millimetres. |
-| [Jig STL](positioning-jig-v08.stl) | Separate positioning guide, millimetres. |
+| Variant | STEP | STL | Max height | Raised step |
+| --- | --- | --- | ---: | ---: |
+| Reference / v7 geometry | [STEP](Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.step) | [STL](Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.stl) | 18.886 mm | ≈2 mm |
+| −1 mm | [STEP](Raiser_v08_appoggi_ridotti_1p0mm.step) | [STL](Raiser_v08_appoggi_ridotti_1p0mm.stl) | 17.886 mm | ≈1 mm |
+| −1.5 mm | [STEP](Raiser_v08_appoggi_ridotti_1p5mm.step) | [STL](Raiser_v08_appoggi_ridotti_1p5mm.stl) | 17.386 mm | ≈0.5 mm |
+| −2 mm TEST | [STEP](Raiser_v08_appoggi_ridotti_2p0mm_TEST.step) | [STL](Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl) | 16.886 mm | ≈0 mm |
 
-The 3MF has the riser's long axis along printer Z (about 208.7 mm). The STL is reoriented to its assembly axes; choose a suitable print orientation in your slicer. Earlier −1 and −1.5 mm studies are not included.
+**The −2 mm variant has effectively flush pads and central roof.** It does not preserve the raised-pad clearance of the reference or the smaller reductions. None of the reduced-height variants has a confirmed physical fit here.
 
-If you try it, please [report](https://github.com/Natizh/Riser-MacbookAirM4-13/issues/new?template=fit-report.yml) the exact file, measured riser height, front-foot contact and whether the laptop rocks. Keep layer height and any shim thickness separate.
+## Guides
 
-[Printing notes](../../docs/PRINTING.md) · [Model details](../../docs/MODEL_FILES.md) · [Attribution](../../docs/ATTRIBUTION_AND_LICENSE.md)
+| Shape | STEP | STL |
+| --- | --- | --- |
+| Side cheeks + rear stops | [STEP](Dima_v08_battute_verticali_lati_retro.step) | [STL](Dima_v08_battute_verticali_lati_retro.stl) |
+| Side cheeks only | [STEP](Dima_v08_battute_verticali_solo_lati.step) | [STL](Dima_v08_battute_verticali_solo_lati.stl) |
+
+## Projects
+
+- [Vertical K2 Plus prototype](PIATTO_UNICO_K2Plus_v08_VERTICALE_PROTOTIPO.3mf): **−2 mm TEST** plus guide with rear stops. Riser long axis is printer Z, about 208.7 mm.
+- [Geometry-only layout](PIATTO_UNICO_v08_GEOMETRIA_SENZA_PROFILO.3mf): **−2 mm TEST** plus the same guide.
+- [Guide only](SOLO_DIMA_v08_K2Plus.3mf): guide with rear stops; no riser.
+
+The projects retain their supplied configuration; they are not pre-sliced or physically validated v8 presets. Check the chosen file, machine settings and layer preview before printing.
+
+[Measured geometry](../../docs/GEOMETRY_AUDIT.md) · [All file details](../../docs/MODEL_FILES.md)

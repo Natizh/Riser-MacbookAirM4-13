@@ -1,0 +1,163 @@
+{
+  "input_archive_sha256": "ec95a4690c7c12f111031baef7f21d6b7f22b0358cc283b2e854e152f8fc72b8",
+  "cad_files": [
+    {
+      "path": "cad/v07/Dima_v07_provata.step",
+      "zip_member": "T7_M4_v08_aggiornato/source/Dima_v07_provata.step",
+      "sha256": "bd8958c3a8504f7c64a1987c20fed45ea6264ab531ffd6df400c8b415daa3b88",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v07/Dima_v07_provata.stl",
+      "zip_member": "T7_M4_v08_aggiornato/source/Dima_v07_provata.stl",
+      "sha256": "31e3022dd3c2c44cdff45436a01cf7ad35fc3c69dd7086d1899159f85c927de7",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v07/Raiser_v07_provato.step",
+      "zip_member": "T7_M4_v08_aggiornato/source/Raiser_v07_provato.step",
+      "sha256": "a73ab14503e43ce627d876d53c7b3e5a8c950025ccacbe2d207742bddc7391b8",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v07/Raiser_v07_provato.stl",
+      "zip_member": "T7_M4_v08_aggiornato/source/Raiser_v07_provato.stl",
+      "sha256": "6410141a4190493e5e2ee1f28f7c22eb863a0bb031613fa834f6ef1c34e55d5d",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Dima_v08_battute_verticali_lati_retro.step",
+      "zip_member": "T7_M4_v08_aggiornato/models/Dima_v08_battute_verticali_lati_retro.step",
+      "sha256": "3ac6fbfc82f45282b0fac6fe4a2a8a2273d7fac871975110d71873583cc2f21c",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Dima_v08_battute_verticali_lati_retro.stl",
+      "zip_member": "T7_M4_v08_aggiornato/models/Dima_v08_battute_verticali_lati_retro.stl",
+      "sha256": "8fc89b8e573e64f4c7a2b896bdcd65b20b34e2b4253ddaadaa9d637956c174bb",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Dima_v08_battute_verticali_solo_lati.step",
+      "zip_member": "T7_M4_v08_aggiornato/models/Dima_v08_battute_verticali_solo_lati.step",
+      "sha256": "834f27242e837df20f0847af798386ea83fb91b99297baab85a087ef7abfbcfd",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Dima_v08_battute_verticali_solo_lati.stl",
+      "zip_member": "T7_M4_v08_aggiornato/models/Dima_v08_battute_verticali_solo_lati.stl",
+      "sha256": "3a4f242bf91777302ef0c34a61615095e8be7f0685b3a890f1c42552f5e3cc36",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/PIATTO_UNICO_K2Plus_v08_VERTICALE_PROTOTIPO.3mf",
+      "zip_member": "T7_M4_v08_aggiornato/models/PIATTO_UNICO_K2Plus_v08_VERTICALE_PROTOTIPO.3mf",
+      "sha256": "f238e4f610163020bce0a4c159377f45001f98e50a3219adb86e8d19a3685034",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/PIATTO_UNICO_v08_GEOMETRIA_SENZA_PROFILO.3mf",
+      "zip_member": "T7_M4_v08_aggiornato/models/PIATTO_UNICO_v08_GEOMETRIA_SENZA_PROFILO.3mf",
+      "sha256": "46f3c3bba1d02f5444e29bc2b67d68f0dba94be4f80e26be7e796dd6069d1f9a",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.step",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.step",
+      "sha256": "e50e001acedca5be35facc95cd17e1efe576e42311c9cbd42056c60ac17f0309",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.stl",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.stl",
+      "sha256": "7803b230adb37a544b12f15f2b327b493c23b70136a8d20ae48bc07020258332",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_appoggi_ridotti_1p0mm.step",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_appoggi_ridotti_1p0mm.step",
+      "sha256": "5465b467d8e59a722292fb922ee215ee6c4c88c2c43a9943aa360680863a768b",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_appoggi_ridotti_1p0mm.stl",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_appoggi_ridotti_1p0mm.stl",
+      "sha256": "5bfc9a06fe78ee8d80059afff72c8838cc44a6b26c9297544a9df4370246745a",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_appoggi_ridotti_1p5mm.step",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_appoggi_ridotti_1p5mm.step",
+      "sha256": "8d7b6c3bbb4404ce0786f2606aefb3d6aa7ebb4a4de36a0705647605cab6e5b1",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_appoggi_ridotti_1p5mm.stl",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_appoggi_ridotti_1p5mm.stl",
+      "sha256": "04877c4add33cebd3820a4130b4e2723bbfada797033a09cafc6fa07cffcbd7c",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_appoggi_ridotti_2p0mm_TEST.step",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_appoggi_ridotti_2p0mm_TEST.step",
+      "sha256": "fa5adf30eceeedf22c970389d43ac9943bda64c97bd47f25cd524425435482c5",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl",
+      "zip_member": "T7_M4_v08_aggiornato/models/Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl",
+      "sha256": "719a8464959e307d01d575e9e9fa4f1d6c982ce495c2bacd6fe301942607a7da",
+      "byte_identical": true
+    },
+    {
+      "path": "cad/v08/SOLO_DIMA_v08_K2Plus.3mf",
+      "zip_member": "T7_M4_v08_aggiornato/models/SOLO_DIMA_v08_K2Plus.3mf",
+      "sha256": "4f83dbfc39ba62773ec05b4073659f3092cd6e31fcefe6f43d467cbfa70e89f3",
+      "byte_identical": true
+    }
+  ],
+  "projects": [
+    {
+      "file": "cad/v08/PIATTO_UNICO_K2Plus_v08_VERTICALE_PROTOTIPO.3mf",
+      "objects": [
+        {
+          "name": "Raiser_v08_CORREZIONE_2mm_VERTICALE_209mm",
+          "matches_stl": "Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl",
+          "max_vertex_distance_mm": 2.1394778340859062e-14
+        },
+        {
+          "name": "Dima_v08_LATERALI_e_RESTI_POSTERIORI",
+          "matches_stl": "Dima_v08_battute_verticali_lati_retro.stl",
+          "max_vertex_distance_mm": 0.0
+        }
+      ]
+    },
+    {
+      "file": "cad/v08/PIATTO_UNICO_v08_GEOMETRIA_SENZA_PROFILO.3mf",
+      "objects": [
+        {
+          "name": "Riser_v08_drop2mm_sperimentale",
+          "matches_stl": "Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl",
+          "max_vertex_distance_mm": 0.0
+        },
+        {
+          "name": "Dima_v08_lips_10mm",
+          "matches_stl": "Dima_v08_battute_verticali_lati_retro.stl",
+          "max_vertex_distance_mm": 0.0
+        }
+      ]
+    },
+    {
+      "file": "cad/v08/SOLO_DIMA_v08_K2Plus.3mf",
+      "objects": [
+        {
+          "name": "Dima_v08_battute_verticali",
+          "matches_stl": "Dima_v08_battute_verticali_lati_retro.stl",
+          "max_vertex_distance_mm": 0.0
+        }
+      ]
+    }
+  ],
+  "closed_stl_checks_passed": true,
+  "render_sources_and_images_hash_verified": true
+}

@@ -1,12 +1,13 @@
-# What still needs checking
+# Physical observations and open checks
 
-| Item | Current observation |
+| Item | Current status |
 | --- | --- |
-| SSD fit | The widened v7 cavity accepted my T7; the latest print still needs checking. |
-| Stable contact | v7 needed about 2 mm front shims. v8's −2 mm pad revision has not been physically confirmed. |
-| Jig | v7 needed tape; v8 adds upright locating features, with physical fit pending. |
-| SSD removal and cable | Check access and connector clearance in the actual mounted assembly. |
-| Attachment | My v7 uses double-sided tape on the two lateral pads only; the tape is reported as resistant up to 40 °C. Long-term durability is unmeasured. |
-| Heat and material durability | The 40 °C figure is a tape rating, not a measured assembly temperature. I have no controlled thermal or long-term load results. |
-| Real-build images | README photo slots are reserved for v7. No v8 physical-build photos yet. |
-| Public CAD release | Source-model redistribution terms still need checking. See attribution notes. |
+| SSD fit | The widened v7 holder accepted my T7. The v8 reduced-height prints are untested here. |
+| Front feet | The v7 fit needed about 2 mm front shims to stop rocking. |
+| Inherited angle | All risers retain about 4.40° support slope. No corrected laptop-contact angle has been physically established. |
+| −2 mm variant | Its pad planes are effectively flush with the central roof; it does not preserve the reference's 2 mm raised step. |
+| Jig | v7 needed tape. The upright guides, with/without rear stops, need physical fit checks. |
+| Attachment | v7 uses double-sided tape only on the raised lateral pads. The stated 40 °C tape rating is not a measured assembly temperature. |
+| Cable | Both variants ordered; arrival, connector clearance and carrying-case fit still pending. |
+| Images | Direct renders show their named CAD/STL variants. Real-build photo slots remain v7. |
+| Public CAD release | Original MakerWorld attribution and redistribution terms still need checking. |

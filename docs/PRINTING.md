@@ -1,14 +1,16 @@
 # Printing
 
-## Included v8 files
+## Choose a height variant explicitly
 
-The [v8 folder](../cad/v08/) contains the riser with **−2 mm support-pad correction** and the updated positioning jig. The 3MF retains a vertical riser placement: its long axis is about **208.7 mm along printer Z**. That is print orientation, not the installed support height.
+The original riser STEP/STL files are all included: reference, **−1 mm**, **−1.5 mm**, and **−2 mm TEST**. Each has about **4.40°** support-plane slope. Reducing pad height does not change the inclination.
 
-The separate STL meshes are in millimetres, positioned at the origin. The riser STL is in assembly orientation; choose its print orientation yourself. The STL files carry geometry only, not a machine or material profile.
+The **combined 3MF projects contain −2 mm TEST only**, with the guide that has rear stops. This riser has effectively flush pads and central roof, unlike the reference. For another height, use the corresponding original STL and set its orientation and profile in the slicer.
 
-## My previous successful print
+The K2 Plus combined 3MF places the long axis vertically: about **208.7 mm in printer Z**, using a 90° Y-axis rotation. Installed maximum model heights range from about **18.886 to 16.886 mm**. None of those numbers is layer height.
 
-| Setting | v7 build |
+## My successful v7 print
+
+| Setting | Historical v7 build |
 | --- | --- |
 | Printer | Creality K2 Plus |
 | Nozzle | 0.4 mm |
@@ -16,17 +18,15 @@ The separate STL meshes are in millimetres, positioned at the origin. The riser 
 | Layer height | 0.20 mm |
 | Slicer | Creality Print |
 
-These describe the earlier print, not a validated v8 preset. Check the imported machine profile and reslice for your own printer.
+The original v8 3MFs contain preliminary machine/material settings, not G-code or a physically validated v8 preset. Check the actual profile and reslice. Do not globally scale the part to alter height: that changes the working SSD fit too.
 
-The main practical difficulty was support material entering the SSD cavity. A near-upright orientation helped keep the opening accessible, at the cost of a taller, less forgiving print. Inspect the cavity, retaining features and bed contact in the sliced preview.
+The practical printing difficulty was support material entering the SSD cavity. The near-upright orientation kept it more accessible but produced a tall print. Check the layer preview, slot access, retaining features and bed contact for the selected file.
 
-I previously explored 4 walls, 25–30% gyroid infill and an 8–12 mm brim for the riser. Treat those as starting points to review, rather than fixed requirements. I have not measured long-term material deformation under heat and load.
+## What to include in a report
 
-## Please report the height clearly
+- Exact model filename and pad reduction.
+- Measured maximum riser height in its assembly axes.
+- Printer, filament and layer height, recorded separately.
+- Foot contact, rocking, and any added tape/pad/shim thickness.
 
-- **Variant/correction:** currently the included riser is −2 mm on the support pads.
-- **Measured installed-orientation riser height:** maximum bottom-to-top dimension in mm; nominal mesh value is about 16.89 mm.
-- **Layer height:** your separate slicer setting, for example 0.20 mm.
-- **Result:** steady or rocking, front-foot contact, and any extra pads or shims.
-
-[Open a v8 print report](https://github.com/Natizh/Riser-MacbookAirM4-13/issues/new?template=fit-report.yml).
+[Open a print report](https://github.com/Natizh/Riser-MacbookAirM4-13/issues/new?template=fit-report.yml) · [File matrix](MODEL_FILES.md)

@@ -1,5 +1,12 @@
 # Changelog
 
+## CAD documentation audit — 2026-11-25
+
+- Replaced illustrative images with direct renders of the original STL files.
+- Added all original v8 STEP/STL height variants, both guide variants and the v7 source geometry.
+- Measured and documented the unchanged approximately 4.40° slope and the 2 / 1 / 0.5 / 0 mm pad steps.
+- Explicitly identified the combined 3MF as the −2 mm TEST riser; added measurement and render provenance.
+
 ## Compact cable plan — 2026-11-25
 
 - Linked the short USB-C cable in both READMEs; both variants have been ordered and will be compared on arrival.
@@ -10,7 +17,7 @@
 ## Repository presentation — 2026-11-25
 
 - Reframed the project around integrated SSD storage and everyday usability.
-- Added English and Italian introductions in my own voice, a dark studio illustration, and an exact v8 mesh preview.
+- Added English and Italian introductions and reserved photo slots for the v7 physical build.
 - Reserved three image slots for the physical v7 build.
 - Added the supplied v8 −2 mm 3MF and separate STL meshes.
 - Added a print report form for height, support contact and stability feedback.

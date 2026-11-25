@@ -6,4 +6,4 @@ I still need to confirm the original author's name and the applicable redistribu
 
 Before making a public CAD release, I need to record the source author and license, confirm permission to redistribute the modified geometry, and include the required credit and terms. Attribution alone does not establish permission. I have not added a repository-wide open-source license.
 
-The README hero is an AI-styled illustration based on the actual v8 mesh preview. It is separate from both the CAD geometry and the future photographs of the v7 physical build.
+The current README and variant figures are direct renders of the named original STL files, with measurements from the STEP solids. They are separate from future photographs of the physical v7 build. See [render sources and measurements](GEOMETRY_AUDIT.md).

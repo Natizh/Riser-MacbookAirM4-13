@@ -1,27 +1,23 @@
-# Fit & assembly
+# Fit and assembly
 
-## My v7 mounting method
+## My physical v7 mounting
 
-I used **double-sided tape only on the two lateral support pads** that contact the laptop. I did not cover the whole platform: the middle and ventilation openings stay free of adhesive. The tape I used has a stated heat resistance of **up to 40 °C**. This is the tape's rating, not a measured temperature or a validated limit for the entire assembly.
+I used **double-sided tape only on the two raised lateral pads**. The center and ventilation openings stayed free of adhesive. The tape I used has a stated resistance up to **40 °C**; this is its rating, not the assembly's measured temperature.
 
-For another print, I would check the fit before applying tape:
+## Identify the file first
 
+The reference has about 2 mm of raised step; v8 −1 / −1.5 / −2 mm leave about 1 / 0.5 / 0 mm. All retain roughly 4.40° support slope. The combined 3MF is specifically the **−2 mm TEST** option.
 
-1. Clear the SSD cavity of strings and support marks, then try the T7 without forcing it past the retaining features.
-2. Try the positioning jig against the laptop edges and check clearance around the hinge and rounded corners.
-3. Position the riser temporarily and check the intended supports and front feet on a flat desk. Try typing and opening the lid to check for rocking.
-4. Connect the actual USB-C cable and check that it does not pull on the port or get trapped when moving the laptop.
-5. Confirm that the SSD can be removed again with the support in its intended position.
-6. With the chosen short cable connected, try the actual carrying case. Check that neither plug is pressed sideways and that the cable is not pinched; leave-connected use is the goal, not yet a verified result.
+The −2 mm model has no meaningful geometric step separating its lateral pad planes from the center roof. I cannot assume that it provides the same central clearance as my v7. The actual contact will also depend on the tape thickness and laptop underside.
 
-My planned cable and the requirements for a similar compact solution are in the [hardware notes](HARDWARE.md).
+## Check the real assembly
 
-The centering reference is approximately **47.7 mm from each side** of the laptop. The v8 jig has upright side tabs and rear stops; their fit still needs a physical check.
+1. Clear strings and support marks from the SSD seat, then check insertion and removal without forcing the retaining features.
+2. Try the chosen jig against the laptop's edges and hinge. The guide with rear stops and the side-only guide are separate files.
+3. Position the riser temporarily on a flat desk. Check simultaneous contact and rocking during typing and lid movement before applying tape.
+4. If using tape, record its thickness and apply it to the intended lateral contact areas; keep the openings clear.
+5. Check the chosen short cable, lid movement and neighboring ports. Then try the actual carrying case with neither connector pinched or pushed sideways.
 
-## Height and contact
+My original v7 fit needed approximately **2 mm front-foot shims**. That does not prove that a 2 mm rear pad reduction is the right correction, especially since it leaves the angle unchanged.
 
-The physical v7 test needed roughly **2 mm shims beneath both front feet**. The included v8 file reduces the upper support pads by **2 mm**, but these two dimensions are not mechanically equivalent. I still need to confirm that the revised contact geometry sits steadily.
-
-Please report the measured riser height, which feet touch the desk, rocking during typing, and any added pads or adhesive thickness. A side photo is especially useful.
-
-The tape mounting describes my v7 build. Its long-term durability and the assembly's thermal performance have not been measured; SSD serviceability still needs checking in the mounted setup.
+Please report the exact model file, measured maximum riser height, tape/pad/shim thickness, foot contact and whether the Mac rocks. A side photo is useful. Long-term attachment durability and loaded thermal behavior have not been measured.

@@ -1,25 +1,29 @@
 # My build log
 
-## v5 — first SSD fit sample
+## v5 — first fit sample
 
-I adapted a rear riser to house the T7 and printed a small holder sample first. The 8 mm thickness fit was usable, but the roughly 57 mm cavity was too narrow for the drive.
+The first small holder sample accepted the 8 mm thickness, but its roughly 57 mm width was too tight for the T7.
 
 ## v6 — local clearance correction
 
-I widened the SSD cavity by about **0.8 mm on each side** while preserving the thickness fit and outer support geometry.
-
-![Early cavity-clearance study](../assets/02-fit-relief-v06.png)
+I widened the SSD cavity by about **0.8 mm per side**, keeping the thickness fit and outer support geometry.
 
 ## v7 — physical prototype
 
-I added a flat centering jig and printed the riser and jig on a **Creality K2 Plus**, using Hyper PLA, a 0.4 mm nozzle and 0.20 mm layers. The T7 fitted the widened cavity. The jig helped with positioning but needed tape to stay aligned.
+I printed the riser and flat positioning jig on a **Creality K2 Plus**, using Hyper PLA, a 0.4 mm nozzle and 0.20 mm layers. The T7 fitted. The flat jig helped center the riser but needed tape to stay aligned.
 
-The fit test exposed another issue: the front laptop feet did not sit correctly on the desk. Temporary shims of roughly **2 mm under each front foot** stopped the rocking. I am reserving the README photo slots for this physical v7 build.
+I mounted the riser using double-sided tape only on its two raised lateral pads; the tape I used is stated to resist up to 40 °C. Roughly **2 mm shims under each front foot** stopped the rocking observed in my fit test. The photo slots are reserved for this physical build.
 
-## v8 — latest revision, physical test pending
+## v8 — a family of height experiments
 
-I revised the jig with upright side tabs and rear stops, and explored lower support pads. The included 3MF is named `PIATTO_UNICO_K2Plus_v08_VERTICALE_PROTOTIPO.3mf`; its riser object identifies a **−2 mm correction**. Its mesh is about **208.70 × 70.00 × 16.89 mm** in assembly orientation.
+The supplied package preserves the v7 reference and includes **−1, −1.5 and −2 mm** pad reductions, plus two upright-guide variants. All four risers retain approximately **4.40°** of support slope. These are not different inclination options.
 
-I extracted separate STL meshes from that 3MF without changing their shape. The riser STL is laid in assembly orientation and must be oriented in the slicer; the 3MF retains its prepared vertical placement. The other earlier height studies are not included as printable files here.
+The maximum CAD heights are 18.886, 17.886, 17.386 and 16.886 mm. The raised-pad step correspondingly falls from roughly 2 mm to 1, 0.5 and 0 mm. The **−2 mm TEST** variant therefore has no meaningful raised step above the central roof.
 
-I consider v8 the latest intended design, but I have not yet confirmed the physical fit. Reports of measured height, front-foot contact and rocking will help me decide whether it is ready to settle on.
+The supplied combined 3MF projects contain the **−2 mm TEST** riser and the guide with rear stops. The vertical K2 Plus project rotates the long axis into printer Z, about 208.7 mm high; this is build orientation, not a new part slope.
+
+I have not physically confirmed these reduced-height variants. The earlier front-foot shims do not identify the correct rear height or prove that the inherited angle matches the laptop's contact geometry.
+
+## Geometry documentation
+
+The repository now includes the original STEP/STL variants and direct Blender renders with an explicit source-file map. The reference STEP and original v7 source STEP have zero-volume Boolean differences in both directions. See the [geometry measurements](GEOMETRY_AUDIT.md).

@@ -1,0 +1,377 @@
+{
+  "measurement_tool": "CadQuery",
+  "measurement_tool_version": "2.7.0",
+  "units": "mm, mm^3, degrees",
+  "angle_definition": "Upward support-face normal versus +Z; equivalent to support plane versus the XY base plane. This is not a measured laptop pitch.",
+  "gap_definition": "Vertical difference between the left pad plane and central roof plane at x=9 mm, y=35 mm. Sub-micrometre residuals are retained in JSON and rounded to nominal 0 mm in the documentation.",
+  "models": [
+    {
+      "id": "reference",
+      "step_file": "cad/v08/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.step",
+      "step_sha256": "e50e001acedca5be35facc95cd17e1efe576e42311c9cbd42056c60ac17f0309",
+      "stl_file": "cad/v08/Raiser_v08_RIFERIMENTO_IDENTICO_STAMPATO.stl",
+      "stl_sha256": "7803b230adb37a544b12f15f2b327b493c23b70136a8d20ae48bc07020258332",
+      "nominal_pad_reduction_mm": 0,
+      "bounding_box_mm": [
+        208.70000019999998,
+        70.00000020000026,
+        18.885980200000002
+      ],
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 103482.1610354554,
+      "left_pad_plane": {
+        "area_mm2": 1263.7241965324436,
+        "normal": [
+          -0.0,
+          -0.07671582158994306,
+          0.9970529989512995
+        ],
+        "center_mm": [
+          9.0,
+          35.00000000000016,
+          16.19298999999786
+        ],
+        "inclination_deg": 4.399815735921,
+        "bounds_mm": [
+          -1e-07,
+          18.0000001,
+          -1e-07,
+          70.0000001,
+          13.4999999,
+          18.8859801
+        ]
+      },
+      "right_pad_plane": {
+        "area_mm2": 1263.7241965324436,
+        "normal": [
+          -0.0,
+          -0.07671582158994306,
+          0.9970529989512995
+        ],
+        "center_mm": [
+          199.7,
+          35.00000000000016,
+          16.19298999999786
+        ],
+        "inclination_deg": 4.399815735921,
+        "bounds_mm": [
+          190.6999999,
+          208.70000009999998,
+          -1e-07,
+          70.0000001,
+          13.4999999,
+          18.8859801
+        ]
+      },
+      "central_roof_plane": {
+        "area_mm2": 9788.969433764232,
+        "normal": [
+          0.0,
+          -0.0767190281267443,
+          0.997052752226926
+        ],
+        "center_mm": [
+          103.79171878457862,
+          34.804446290784995,
+          14.17805618906334
+        ],
+        "inclination_deg": 4.399999999995686,
+        "bounds_mm": [
+          20.999660219219,
+          187.70033978077998,
+          -1.0000027000623958e-07,
+          70.0000001,
+          11.499999900004001,
+          16.886206553854002
+        ]
+      },
+      "pad_step_above_central_roof_at_y35_mm": 1.9998867730681056,
+      "added_material_vs_reference_mm3": 0.0,
+      "removed_material_vs_reference_mm3": 0.0
+    },
+    {
+      "id": "minus1",
+      "step_file": "cad/v08/Raiser_v08_appoggi_ridotti_1p0mm.step",
+      "step_sha256": "5465b467d8e59a722292fb922ee215ee6c4c88c2c43a9943aa360680863a768b",
+      "stl_file": "cad/v08/Raiser_v08_appoggi_ridotti_1p0mm.stl",
+      "stl_sha256": "5bfc9a06fe78ee8d80059afff72c8838cc44a6b26c9297544a9df4370246745a",
+      "nominal_pad_reduction_mm": 1,
+      "bounding_box_mm": [
+        208.70000019999998,
+        70.00000020000026,
+        17.885980100000964
+      ],
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 100857.16103545912,
+      "left_pad_plane": {
+        "area_mm2": 1369.0345462434104,
+        "normal": [
+          0.0,
+          -0.07671582158990328,
+          0.9970529989513026
+        ],
+        "center_mm": [
+          9.7499999999995,
+          34.99999999999994,
+          15.192990000000929
+        ],
+        "inclination_deg": 4.399815735918678,
+        "bounds_mm": [
+          -9.999999950039963e-08,
+          19.5000001,
+          -1e-07,
+          70.0000001,
+          12.499999899999477,
+          17.885980100000964
+        ]
+      },
+      "right_pad_plane": {
+        "area_mm2": 1369.0345462441808,
+        "normal": [
+          0.0,
+          -0.07671582158990328,
+          0.9970529989513026
+        ],
+        "center_mm": [
+          198.94999999999501,
+          34.99999999999994,
+          15.192990000000929
+        ],
+        "inclination_deg": 4.399815735918678,
+        "bounds_mm": [
+          189.19999989999002,
+          208.70000009999998,
+          -1e-07,
+          70.0000001,
+          12.499999899999477,
+          17.885980100000964
+        ]
+      },
+      "central_roof_plane": {
+        "area_mm2": 9788.969433764232,
+        "normal": [
+          0.0,
+          -0.0767190281267443,
+          0.997052752226926
+        ],
+        "center_mm": [
+          103.79171878457862,
+          34.804446290784995,
+          14.17805618906334
+        ],
+        "inclination_deg": 4.399999999995686,
+        "bounds_mm": [
+          20.999660219219,
+          187.70033978077998,
+          -1.0000027000623958e-07,
+          70.0000001,
+          11.499999900004001,
+          16.886206553854002
+        ]
+      },
+      "pad_step_above_central_roof_at_y35_mm": 0.9998867730711929,
+      "added_material_vs_reference_mm3": 0.0,
+      "removed_material_vs_reference_mm3": 2624.999999998723
+    },
+    {
+      "id": "minus1p5",
+      "step_file": "cad/v08/Raiser_v08_appoggi_ridotti_1p5mm.step",
+      "step_sha256": "8d7b6c3bbb4404ce0786f2606aefb3d6aa7ebb4a4de36a0705647605cab6e5b1",
+      "stl_file": "cad/v08/Raiser_v08_appoggi_ridotti_1p5mm.stl",
+      "stl_sha256": "04877c4add33cebd3820a4130b4e2723bbfada797033a09cafc6fa07cffcbd7c",
+      "nominal_pad_reduction_mm": 1.5,
+      "bounding_box_mm": [
+        208.70000019999998,
+        70.00000020000026,
+        17.385980100001397
+      ],
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 99465.9110354603,
+      "left_pad_plane": {
+        "area_mm2": 1421.689721098999,
+        "normal": [
+          0.0,
+          -0.07671582158990328,
+          0.9970529989513026
+        ],
+        "center_mm": [
+          10.125,
+          34.99999999999994,
+          14.692990000000927
+        ],
+        "inclination_deg": 4.399815735918678,
+        "bounds_mm": [
+          -9.999999922284388e-08,
+          20.2500001,
+          -1.000000002220446e-07,
+          70.0000001,
+          11.999999899999906,
+          17.385980100001397
+        ]
+      },
+      "right_pad_plane": {
+        "area_mm2": 1421.6897210996995,
+        "normal": [
+          0.0,
+          -0.07671582158990328,
+          0.9970529989513026
+        ],
+        "center_mm": [
+          198.574999999995,
+          34.99999999999994,
+          14.692990000000929
+        ],
+        "inclination_deg": 4.399815735918678,
+        "bounds_mm": [
+          188.44999989999002,
+          208.70000009999998,
+          -1.000000002220446e-07,
+          70.0000001,
+          11.999999899999906,
+          17.385980100001397
+        ]
+      },
+      "central_roof_plane": {
+        "area_mm2": 9788.969433764232,
+        "normal": [
+          0.0,
+          -0.0767190281267443,
+          0.997052752226926
+        ],
+        "center_mm": [
+          103.79171878457862,
+          34.804446290784995,
+          14.17805618906334
+        ],
+        "inclination_deg": 4.399999999995686,
+        "bounds_mm": [
+          20.999660219219,
+          187.70033978077998,
+          -1.0000027000623958e-07,
+          70.0000001,
+          11.499999900004001,
+          16.886206553854002
+        ]
+      },
+      "pad_step_above_central_roof_at_y35_mm": 0.4998867730711911,
+      "added_material_vs_reference_mm3": 0.0,
+      "removed_material_vs_reference_mm3": 4016.249999997727
+    },
+    {
+      "id": "minus2",
+      "step_file": "cad/v08/Raiser_v08_appoggi_ridotti_2p0mm_TEST.step",
+      "step_sha256": "fa5adf30eceeedf22c970389d43ac9943bda64c97bd47f25cd524425435482c5",
+      "stl_file": "cad/v08/Raiser_v08_appoggi_ridotti_2p0mm_TEST.stl",
+      "stl_sha256": "719a8464959e307d01d575e9e9fa4f1d6c982ce495c2bacd6fe301942607a7da",
+      "nominal_pad_reduction_mm": 2,
+      "bounding_box_mm": [
+        208.70000000000158,
+        70.00000000000034,
+        16.886206453854
+      ],
+      "valid_solid": true,
+      "solid_count": 1,
+      "volume_mm3": 98022.16087515731,
+      "left_pad_plane": {
+        "area_mm2": 1475.0469649525908,
+        "normal": [
+          0.0,
+          -0.07671582158990328,
+          0.9970529989513026
+        ],
+        "center_mm": [
+          10.504999999999999,
+          34.99999999999995,
+          14.19299000000093
+        ],
+        "inclination_deg": 4.399815735918678,
+        "bounds_mm": [
+          1.0547118733938987e-15,
+          21.01,
+          -7.727152251389e-14,
+          70.0,
+          11.499999999999417,
+          16.885980000001673
+        ]
+      },
+      "right_pad_plane": {
+        "area_mm2": 1475.0469509112108,
+        "normal": [
+          0.0,
+          -0.07671582158990328,
+          0.9970529989513026
+        ],
+        "center_mm": [
+          198.1950001,
+          34.99999999999995,
+          14.19299000000093
+        ],
+        "inclination_deg": 4.399815735918678,
+        "bounds_mm": [
+          187.6900002,
+          208.7,
+          -7.7271522513894e-14,
+          70.0,
+          11.499999999999417,
+          16.885980000001673
+        ]
+      },
+      "central_roof_plane": {
+        "area_mm2": 9787.541461521585,
+        "normal": [
+          0.0,
+          -0.0767190281267443,
+          0.997052752226926
+        ],
+        "center_mm": [
+          103.79163745262508,
+          34.804389333555996,
+          14.17805180644342
+        ],
+        "inclination_deg": 4.399999999995686,
+        "bounds_mm": [
+          21.00999999999999,
+          187.6900002,
+          -3.055333763768431e-13,
+          70.00000000000004,
+          11.500000000004,
+          16.886206453854
+        ]
+      },
+      "pad_step_above_central_roof_at_y35_mm": -0.00011322692880533225,
+      "added_material_vs_reference_mm3": 0.0,
+      "removed_material_vs_reference_mm3": 5460.000160303903
+    }
+  ],
+  "reference_vs_v7_source_symmetric_difference_mm3": [
+    0.0,
+    0.0
+  ],
+  "jigs": [
+    {
+      "file": "cad/v08/Dima_v08_battute_verticali_lati_retro.step",
+      "sha256": "3ac6fbfc82f45282b0fac6fe4a2a8a2273d7fac871975110d71873583cc2f21c",
+      "valid_solid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        317.0,
+        84.4,
+        10.000000000000007
+      ]
+    },
+    {
+      "file": "cad/v08/Dima_v08_battute_verticali_solo_lati.step",
+      "sha256": "834f27242e837df20f0847af798386ea83fb91b99297baab85a087ef7abfbcfd",
+      "valid_solid": true,
+      "solid_count": 1,
+      "bounding_box_mm": [
+        317.0,
+        84.4,
+        10.000000000000007
+      ]
+    }
+  ]
+}

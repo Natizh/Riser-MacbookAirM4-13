@@ -2,39 +2,38 @@
 
 I started with a storage problem: I wanted my external SSD to travel with the laptop without becoming another loose item to manage.
 
-## Why below the laptop
+## Storage under the laptop
 
-A drive on the back of the display adds mass and a lever arm to the lid and hinges. I chose an underside mount to avoid that extra lid load. I expect this arrangement to suit long-term use better, but I have not performed a hinge-wear comparison.
+Mounting the T7 under the Mac avoids adding its mass to the display and hinges. I chose that arrangement for everyday use and expected durability, without a comparative hinge-wear test. Both variants of the linked short cable have been ordered; their installed fit is still untested.
 
-The rear support houses the Samsung T7 and leaves space for a short USB-C connection. I have ordered both variants of the [linked short USB-C cable](HARDWARE.md) and will test them when they arrive. The aim is a compact route close to the body so the cable can stay connected when put away; neither variant's fit has been confirmed yet.
+## Lateral pads and mounting
 
-## Two lateral contacts, not a full adhesive bed
+The **v7/reference** geometry has two raised pads at the short ends. Each original upper pad face spans about 18 × 70 mm in XY projection, with a nominal 2 mm step above the central roof. The wider transitions beside those faces are part of the solid too.
 
-The laptop bears on two lateral support pads at the ends of the riser. These are the intended mounting surfaces; the broad central platform is not a full-area adhesive bed.
+In my physical v7 build, I put double-sided tape only on the lateral contact surfaces. The tape I used has a stated resistance up to 40 °C. I left the center and openings free of adhesive; the tape rating is not a measurement of the assembly temperature.
 
-In my physical v7 build I used double-sided tape only on those two pads, leaving the middle and ventilation openings clear. The tape I used has a stated heat resistance of **up to 40 °C**. That figure describes the tape, not a measured operating temperature or a thermal rating for the complete assembly.
+## What v8 actually changes
 
-## Openings and clearance
+The reduced-height files trim the two pads and their inward transitions, while keeping the support slope at about **4.40°**. The nominal 1 / 1.5 / 2 mm reductions leave approximately **1 / 0.5 / 0 mm** of raised step above the central roof.
 
-I included openings so the support would not form a completely closed block around the drive and laptop underside. The raised position also increases the gap above the desk compared with the stock feet. Both are intended to leave room for passive heat dissipation. I have no controlled temperature measurements yet, so I do not claim a cooling or performance gain.
+In particular, **−2 mm makes the lateral contact planes effectively flush with the central roof**. The original recessed-center arrangement cannot be assumed for that variant. Tape thickness and the actual laptop underside also affect contact, so the physical v7 mounting result is not proof of a v8 fit.
 
-## Fit and placement
+The support-plane angle is measured against the model's XY base plane along the 70 mm depth. It is not the mounted Mac's measured inclination. Lowering the pads does not recalibrate that angle.
 
-I widened the SSD cavity locally by about 0.8 mm per side after a nominal-width sample failed. I kept the thickness fit that had worked, rather than scaling the entire support.
+## Openings and desk clearance
 
-The removable jig helps center the part. The v7 flat guide needed tape; the v8 guide adds upright side tabs and rear locating stops.
+The model has real rounded roof openings, internal slot geometry and underside ventilation slots. The current images render those exact features from the supplied STL files. The holes and lift leave space for passive heat dissipation; I have no measured cooling or performance result.
 
-| Reference | Nominal / model dimension |
+## Fit and positioning
+
+The earlier SSD cavity was widened locally by roughly 0.8 mm per side after a failed sample fit. I kept the thickness fit that worked. The flat v7 positioning guide needed tape; the two v8 guides add upright side cheeks, either with or without rear stops.
+
+| Reference | Nominal / measured CAD value |
 | --- | ---: |
 | MacBook Air 13″ M4 (2025) body | 304.1 × 215 × 11.3 mm |
 | Samsung T7 | 85 × 57 × 8 mm |
-| Included v8 riser, −2 mm pads | about 208.70 × 70.00 × 16.89 mm |
+| Riser plan size | about 208.7 × 70 mm |
+| Maximum riser heights, reference / −1 / −1.5 / −2 | 18.886 / 17.886 / 17.386 / 16.886 mm |
 | Nominal centering margin | about 47.7 mm per side |
 
-The v8 height is the mesh bounding height in assembly orientation, not the laptop's lift or a slicer layer height. The supplied 3MF places the riser vertically for printing, with its long axis about 208.7 mm high.
-
-## Why I still need height feedback
-
-My v7 fit test needed roughly 2 mm shims under the front feet to stop rocking. That observation prompted support-pad changes, but front shim height and rear pad correction are different measurements. Earlier design work explored −1, −1.5 and −2 mm; the file currently included is the **−2 mm** revision only.
-
-![Exact v8 mesh preview](../assets/cad-v08-mesh.png)
+[Actual variant views and measurements](GEOMETRY_AUDIT.md) · [File selection](MODEL_FILES.md)

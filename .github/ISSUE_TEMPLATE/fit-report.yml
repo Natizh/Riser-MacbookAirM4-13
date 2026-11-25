@@ -9,15 +9,15 @@ body:
     id: version
     attributes:
       label: Model file and support-pad correction / File e correzione
-      placeholder: "riser-v08-minus2mm.stl or supplied 3MF; -2 mm pads; list any changes"
+      placeholder: "Original filename; reference / -1 / -1.5 / -2 mm TEST; list changes"
     validations:
       required: true
   - type: input
     id: riser-height
     attributes:
       label: Measured riser height in mm / Altezza misurata del supporto
-      description: "Maximum bottom-to-top height in assembly orientation, not layer height or vertical print Z. Nominal included model: about 16.89 mm. If unmeasured, say so."
-      placeholder: "16.9 mm measured with calipers, or not measured"
+      description: "Maximum bottom-to-top height in assembly orientation, not layer height or vertical print Z. Nominal heights: reference 18.886, -1 17.886, -1.5 17.386, -2 16.886 mm. If unmeasured, say so."
+      placeholder: "Variant and measured height in mm, or not measured"
     validations:
       required: true
   - type: dropdown
