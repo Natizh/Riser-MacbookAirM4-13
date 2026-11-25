@@ -12,9 +12,13 @@ I widened the SSD cavity by about **0.8 mm per side**, keeping the thickness fit
 
 I printed the riser and flat positioning jig on a **Creality K2 Plus**, using Hyper PLA, a 0.4 mm nozzle and 0.20 mm layers. The T7 fitted. The flat jig helped center the riser but needed tape to stay aligned.
 
-I mounted the riser using double-sided tape only on its two raised lateral pads; the tape I used is stated to resist up to 40 °C. Roughly **2 mm shims under each front foot** stopped the rocking observed in my fit test. The photo slots are reserved for this physical build.
+I mounted the riser using double-sided tape only on its two raised lateral pads; the tape I used is stated to resist up to 40 °C.
+
+After mounting it, the **two front feet on the trackpad side no longer touched the desk**. Resting my hands near the front edge made the laptop rock. I added small shims of roughly **2 mm beneath each of those two feet**. With both shims fitted, the laptop is stable in my everyday use; this is the v7 setup I currently use. The photo slots are reserved for this physical build.
 
 ## v8 — a family of height experiments
+
+The v7 mounting test prompted me to try reducing the height of the two lateral contact pads. One possible contributor is the total stack height of the printed pads plus double-sided tape: I had not included the tape thickness in the initial sizing. I have not isolated its contribution from the other contact and angle factors.
 
 The supplied package preserves the v7 reference and includes **−1, −1.5 and −2 mm** pad reductions, plus two upright-guide variants. All four risers retain approximately **4.40°** of support slope. These are not different inclination options.
 

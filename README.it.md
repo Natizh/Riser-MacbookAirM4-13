@@ -34,6 +34,10 @@ Li considero **candidati per una prova di montaggio**. Le dimensioni pubblicate 
 
 Il Mac appoggia su **due fasce laterali rialzate**. Ho applicato il **biadesivo solo su queste superfici**, lasciando libere la zona centrale e le aperture. Il nastro che ho usato è dichiarato resistente fino a **40 °C**.
 
+Dopo il montaggio, i **due piedini anteriori, dal lato del trackpad**, restavano sollevati dalla scrivania: appoggiando le mani vicino al bordo anteriore, il Mac oscillava. Ho aggiunto piccoli spessori di circa **2 mm sotto entrambi i piedini**; con questa correzione è stabile nel mio utilizzo quotidiano.
+
+Questa prova ha motivato la v8, che ribassa i due appoggi laterali. Una possibile causa è l'altezza complessiva di appoggi e biadesivo: nel primo dimensionamento non avevo considerato lo spessore del nastro. È un'ipotesi da verificare con le prove delle varianti ribassate.
+
 Le aperture e il maggiore spazio dalla scrivania lasciano margine alla dissipazione passiva. Non ho misurato un miglioramento termico né la temperatura dell'insieme montato.
 
 ## Le varianti v8
@@ -49,7 +53,7 @@ Il pacchetto v8 contiene **varianti di altezza, tutte con la stessa inclinazione
 
 **Il 3MF combinato contiene la variante −2 mm TEST**, non un riser con inclinazione diversa. In quella variante il gradino del riferimento si annulla. Queste sono quote CAD: non misurano l'inclinazione effettiva del Mac né dimostrano la stabilità dell'appoggio.
 
-Ho provato fisicamente la **v7**, usando spessori di circa **2 mm sotto i piedini anteriori** per eliminare l'oscillazione. Le varianti di altezza v8 restano da provare. [Confronto dei modelli reali](docs/GEOMETRY_AUDIT.md).
+La **v7 con gli spessori anteriori è il montaggio che uso attualmente**. Le varianti di altezza v8 restano da provare. [Confronto dei modelli reali](docs/GEOMETRY_AUDIT.md).
 
 ## Un cavo che non intralci
 

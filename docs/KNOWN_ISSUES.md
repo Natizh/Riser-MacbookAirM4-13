@@ -3,7 +3,8 @@
 | Item | Current status |
 | --- | --- |
 | SSD fit | The widened v7 holder accepted my T7. The v8 reduced-height prints are untested here. |
-| Front feet | The v7 fit needed about 2 mm front shims to stop rocking. |
+| Front feet | After mounting v7, the two front feet on the trackpad side were above the desk. About 2 mm shims beneath both feet made my current setup stable in everyday use. |
+| Reason for the v8 height variants | The v7 result prompted lower lateral contact pads. Tape thickness was omitted from the initial sizing and may have contributed to excess total height; the cause has not been isolated. |
 | Inherited angle | All risers retain about 4.40° support slope. No corrected laptop-contact angle has been physically established. |
 | −2 mm variant | Its pad planes are effectively flush with the central roof; it does not preserve the reference's 2 mm raised step. |
 | Jig | v7 needed tape. The upright guides, with/without rear stops, need physical fit checks. |

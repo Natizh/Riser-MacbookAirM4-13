@@ -16,6 +16,12 @@ The **v7/reference** geometry has two raised pads at the short ends. Each origin
 
 In my physical v7 build, I put double-sided tape only on the lateral contact surfaces. The tape I used has a stated resistance up to 40 °C. I left the center and openings free of adhesive; the tape rating is not a measurement of the assembly temperature.
 
+## Why I reduced the v8 contact pads
+
+With v7 mounted using double-sided tape, the two front feet on the trackpad side stayed above the desk and the laptop rocked when I rested my hands near the front edge. Roughly 2 mm shims beneath both front feet made my current setup stable in everyday use.
+
+That observation motivated the lower v8 lateral contact pads. I suspect the combined pad and tape height may have contributed: I had not included the tape thickness in the initial sizing. This is a proposed explanation, not an isolated measurement of the cause. The v8 variants still need physical testing.
+
 ## What v8 actually changes
 
 The reduced-height files trim the two pads and their inward transitions, while keeping the support slope at about **4.40°**. The nominal 1 / 1.5 / 2 mm reductions leave approximately **1 / 0.5 / 0 mm** of raised step above the central roof.

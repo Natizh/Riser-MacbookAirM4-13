@@ -34,6 +34,10 @@ I consider these **candidates for a fit test**. The published size does not spec
 
 The Mac rests on **two raised lateral pads**. I put **double-sided tape only on those contact surfaces**, leaving the middle and openings clear. The tape I used has a stated resistance up to **40 °C**.
 
+After mounting it, the **two front feet, on the trackpad side**, stayed above the desk: the Mac rocked when I rested my hands near the front edge. I added small shims of roughly **2 mm beneath both front feet**. With that correction, it is stable in my everyday use.
+
+That test motivated v8's lower lateral pads. One possible cause is the combined height of the pads and double-sided tape: I had not included the tape thickness in the initial sizing. This remains a hypothesis to check with the reduced-height variants.
+
 The openings and extra space above the desk leave room for passive heat dissipation. I have not measured a cooling improvement or the assembly's operating temperature.
 
 ## v8 variants
@@ -49,7 +53,7 @@ The v8 package contains **height variants, all with the same approximately 4.40�
 
 **The combined 3MF contains the −2 mm TEST variant**, not a differently inclined riser. It does not retain the reference model's raised-pad gap. These are CAD dimensions, not measured laptop pitch or proof of stable contact.
 
-I have physically tried **v7**, using roughly **2 mm shims beneath the front feet** to stop rocking. The v8 height variants still need physical tests. [See the actual variants side by side](docs/GEOMETRY_AUDIT.md).
+The **v7 with front-foot shims is my current setup**. The v8 height variants still need physical tests. [See the actual variants side by side](docs/GEOMETRY_AUDIT.md).
 
 ## A cable that stays out of the way
 
