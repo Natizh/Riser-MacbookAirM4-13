@@ -6,7 +6,7 @@ I started with a storage problem: I wanted my external SSD to travel with the la
 
 A drive on the back of the display adds mass and a lever arm to the lid and hinges. I chose an underside mount to avoid that extra lid load. I expect this arrangement to suit long-term use better, but I have not performed a hinge-wear comparison.
 
-The rear support houses the Samsung T7 and leaves space for a short USB-C connection. I plan to use the [linked short USB-C cable](HARDWARE.md), with a compact route close to the body so it can stay connected when put away. The ordered length, connector variant and carrying-case fit still need checking.
+The rear support houses the Samsung T7 and leaves space for a short USB-C connection. I have ordered both variants of the [linked short USB-C cable](HARDWARE.md) and will test them when they arrive. The aim is a compact route close to the body so the cable can stay connected when put away; neither variant's fit has been confirmed yet.
 
 ## Openings and clearance
 

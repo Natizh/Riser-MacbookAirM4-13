@@ -7,7 +7,7 @@ I want the SSD and cable to stay with the Mac, including when I put it away. Thi
 | Laptop | MacBook Air 13-inch M4 (2025). |
 | SSD | Samsung Portable SSD T7, 2 TB; fitted in my v7 print. |
 | Holder | v8 rear riser and positioning jig; physical stability test pending. |
-| Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), which I plan to use. Exact ordered length and connector variant still to be recorded; not yet fit-tested in this assembly. |
+| Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), both variants ordered and awaiting delivery. I will test both before choosing which to leave connected; exact lengths and connector dimensions will be recorded after arrival. |
 | Attachment | Removable mounting method still to be settled. |
 | Carrying case | Check my actual case with the riser, SSD and cable fitted; no universal fit claim. |
 
@@ -18,13 +18,11 @@ I want the SSD and cable to stay with the Mac, including when I put it away. Thi
 - **Enough slack to avoid tension**, without a loose loop that catches on the case.
 - **USB 3.2 Gen 2 / 10 Gbps data support or better** to match the T7's interface. Samsung specifies this in the [T7 manual](https://download.semiconductor.samsung.com/resources/user-manual/samsung_portable_ssd_t7_user_manual_english.pdf); a charging-power figure alone does not establish data speed.
 
-The linked item is my planned choice, not a tested compatibility endorsement. I am not using the listing's headline speed or power figures as measured results, and I have not confirmed the ordered connector dimensions or cable length here.
+I have bought both cable variants and will compare them when they arrive. Neither is fit-tested in this assembly yet. I will compare useful reach, connector protrusion, connection reliability and fit inside my carrying case. The listing's headline speed and power figures are not measured results.
 
 ## Route and carrying-case fit
 
 My intended route keeps the cable close to the Mac's side and the rear holder, with the plugs seated naturally. Before calling it a leave-connected setup, I want to check that the lid and adjacent ports remain usable, and that sliding the assembly into my case does not pinch the cable or press sideways on either plug.
-
-A future refinement could be a **small removable cable clip or shallow routing channel** on the riser, sized after trying the actual cable. Its purpose would be to contain the loose section without clamping the plug or transferring pulls into the ports. This feature is an idea, not part of the current v8 files.
 
 ## Photos to add
 

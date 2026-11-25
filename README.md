@@ -31,9 +31,9 @@ The SSD mount is the main purpose. The slight lift is a consequence of giving it
 
 ## A cable that stays out of the way
 
-I plan to use [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html) to keep the Mac and SSD together as one setup. My aim is to route it close to the body, leave it connected between uses, and put the whole assembly in my carrying case without a loose cable loop.
+I have ordered both variants of [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html) and will try them when they arrive. My aim is to route it close to the body, leave it connected between uses, and put the whole assembly in my carrying case without a loose cable loop.
 
-For a similar build, I would look for a **short data cable with a low-profile angled or U-shaped connector**, long enough to follow the actual route without tension. A small amount of slack at the ports matters more than choosing the absolute shortest cable. I still need to check my selected variant's fit and the clearance inside my case.
+For a similar build, I would look for a **short data cable with a low-profile angled or U-shaped connector**, long enough to follow the actual route without tension. A small amount of slack at the ports matters more than choosing the absolute shortest cable. I will compare the two variants for reach, connector protrusion and clearance inside my case before choosing which one to keep fitted.
 
 [Parts, cable selection and fit notes](docs/HARDWARE.md).
 
@@ -63,7 +63,7 @@ A side photo of foot contact, printer/material and any shims would help me refin
 ## Files & notes
 
 - **[v8 3MF + STL files](cad/v08/)** — the 3MF includes the riser and updated positioning jig; the STL files contain the separate meshes.
-- [Printing](docs/PRINTING.md) · [Fit & assembly](docs/FIT_AND_ASSEMBLY.md) · [Next improvements](docs/ROADMAP.md)
+- [Printing](docs/PRINTING.md) · [Fit & assembly](docs/FIT_AND_ASSEMBLY.md)
 - [Origin & attribution](docs/ATTRIBUTION_AND_LICENSE.md) — I adapted an existing MakerWorld riser; redistribution terms still need checking before a public CAD release.
 
 Feedback from real prints would be very welcome.

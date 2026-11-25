@@ -31,9 +31,9 @@ L'obiettivo principale è lo storage integrato. Il piccolo rialzo deriva dallo s
 
 ## Un cavo che non intralci
 
-Prevedo di usare [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html) per tenere Mac e SSD insieme come un unico oggetto. L'idea è farlo passare vicino al corpo del computer, lasciarlo collegato tra un utilizzo e l'altro e riporre tutto nella custodia senza un anello di cavo libero.
+Ho ordinato entrambe le varianti di [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html) e le proverò appena arrivano. L'idea è farlo passare vicino al corpo del computer, lasciarlo collegato tra un utilizzo e l'altro e riporre tutto nella custodia senza un anello di cavo libero.
 
-Per un montaggio simile cercherei un **cavo dati corto, con connettore angolato o a U poco sporgente**, ma abbastanza lungo da seguire il percorso senza tirare. Un minimo di gioco vicino alle porte conta più di scegliere il cavo più corto in assoluto. Devo ancora verificare la variante scelta e lo spazio nella mia custodia.
+Per un montaggio simile cercherei un **cavo dati corto, con connettore angolato o a U poco sporgente**, ma abbastanza lungo da seguire il percorso senza tirare. Un minimo di gioco vicino alle porte conta più di scegliere il cavo più corto in assoluto. Confronterò le due varianti per lunghezza utile, sporgenza dei connettori e spazio nella custodia prima di scegliere quale lasciare montata.
 
 [Componenti, scelta del cavo e verifiche](docs/HARDWARE.md).
 
@@ -63,7 +63,7 @@ Una foto laterale degli appoggi, stampante/materiale ed eventuali spessori mi ai
 ## File e approfondimenti
 
 - **[3MF e STL della v8](cad/v08/)** — il 3MF contiene riser e dima aggiornata; gli STL sono le due mesh separate.
-- [Stampa](docs/PRINTING.md) · [Montaggio e appoggi](docs/FIT_AND_ASSEMBLY.md) · [Prossimi miglioramenti](docs/ROADMAP.md)
+- [Stampa](docs/PRINTING.md) · [Montaggio e appoggi](docs/FIT_AND_ASSEMBLY.md)
 - [Origine e attribuzione](docs/ATTRIBUTION_AND_LICENSE.md) — sono partito da un riser su MakerWorld; devo ancora verificarne i termini prima di una distribuzione pubblica dei CAD.
 
 I riscontri di chi lo stampa mi farebbero comodo per migliorarlo.
