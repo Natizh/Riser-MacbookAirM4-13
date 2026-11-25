@@ -18,6 +18,18 @@ I wanted to keep a **2 TB Samsung T7** with my **13-inch MacBook Air M4 (2025)**
 
 I avoided mounting it behind the screen to keep extra weight and leverage off the display and hinges. Housing it **under the laptop**, inside a printed rear support, felt like the more durable approach for my use. The SSD mount is the main purpose; the lift makes room for it.
 
+## Other models with the same dimensions
+
+Apple lists **304.1 × 215 × 11.3 mm (width × depth × height)** for my [Air 13-inch M4 (2025)](https://support.apple.com/en-lamr/122209) and these other models:
+
+| Model — official Apple specifications | External dimensions | Riser fit status |
+| --- | --- | --- |
+| [MacBook Air M2 (2022), 13.6-inch display](https://support.apple.com/en-ie/111867) | 304.1 × 215 × 11.3 mm | Same published dimensions; not tested by me. |
+| [MacBook Air 13-inch M3 (2024)](https://support.apple.com/en-us/118551) | 304.1 × 215 × 11.3 mm | Same published dimensions; not tested by me. |
+| [MacBook Air 13-inch M5 (2026)](https://support.apple.com/en-us/126320) | 304.1 × 215 × 11.3 mm | Same published dimensions; not tested by me. |
+
+I consider these **candidates for a fit test**. The published size does not specify underside contact surfaces, foot positions or hinge clearances; the guide and cable route also need checking on each model. My physical test remains the M4/v7 build described below. Dimensions checked against Apple specifications on 25 November 2026.
+
 ## How my v7 is mounted
 
 The Mac rests on **two raised lateral pads**. I put **double-sided tape only on those contact surfaces**, leaving the middle and openings clear. The tape I used has a stated resistance up to **40 °C**.

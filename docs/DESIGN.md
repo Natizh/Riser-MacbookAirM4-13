@@ -6,6 +6,10 @@ I started with a storage problem: I wanted my external SSD to travel with the la
 
 Mounting the T7 under the Mac avoids adding its mass to the display and hinges. I chose that arrangement for everyday use and expected durability, without a comparative hinge-wear test. Both variants of the linked short cable have been ordered; their installed fit is still untested.
 
+## Other laptops with the same published size
+
+Apple lists the same 304.1 × 215 × 11.3 mm external dimensions for the 13-inch-class Air M2 (2022), M3 (2024) and M5 (2026). I have listed them as candidates for fit testing, with [official sources and test status](../README.md#other-models-with-the-same-dimensions). I have not verified the riser, jig or cable route on those models; identical published dimensions alone do not establish matching contact geometry.
+
 ## Lateral pads and mounting
 
 The **v7/reference** geometry has two raised pads at the short ends. Each original upper pad face spans about 18 × 70 mm in XY projection, with a nominal 2 mm step above the central roof. The wider transitions beside those faces are part of the solid too.

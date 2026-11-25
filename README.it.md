@@ -18,6 +18,18 @@ Volevo tenere un **Samsung T7 da 2 TB** insieme al mio **MacBook Air 13″ M4 (2
 
 Ho evitato di fissarlo dietro lo schermo per non aggiungere peso e leva su display e cerniere. Ospitarlo **sotto il computer**, dentro un supporto posteriore stampato in 3D, mi è sembrata la soluzione più durevole per il mio utilizzo. L'obiettivo principale è lo storage integrato; il rialzo ricava lo spazio per ospitarlo.
 
+## Altri modelli con le stesse misure
+
+Apple dichiara **304,1 × 215 × 11,3 mm (larghezza × profondità × altezza)** per il mio [Air 13″ M4 (2025)](https://support.apple.com/en-lamr/122209) e per questi altri modelli:
+
+| Modello — specifiche ufficiali Apple | Dimensioni esterne | Stato della prova con il supporto |
+| --- | --- | --- |
+| [MacBook Air M2 (2022), schermo da 13,6″](https://support.apple.com/en-ie/111867) | 304,1 × 215 × 11,3 mm | Stesse misure dichiarate; non provato da me. |
+| [MacBook Air 13″ M3 (2024)](https://support.apple.com/en-us/118551) | 304,1 × 215 × 11,3 mm | Stesse misure dichiarate; non provato da me. |
+| [MacBook Air 13″ M5 (2026)](https://support.apple.com/en-us/126320) | 304,1 × 215 × 11,3 mm | Stesse misure dichiarate; non provato da me. |
+
+Li considero **candidati per una prova di montaggio**. Le dimensioni pubblicate non descrivono superfici inferiori di contatto, posizione dei piedini o spazi intorno alla cerniera; anche dima e percorso del cavo vanno verificati sul singolo modello. La mia prova fisica resta il montaggio M4/v7 descritto sotto. Dimensioni verificate sulle specifiche Apple il 25 novembre 2026.
+
 ## Come ho montato la v7
 
 Il Mac appoggia su **due fasce laterali rialzate**. Ho applicato il **biadesivo solo su queste superfici**, lasciando libere la zona centrale e le aperture. Il nastro che ho usato è dichiarato resistente fino a **40 °C**.
