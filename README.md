@@ -59,13 +59,18 @@ The **v7 with front-foot shims is my current setup**. The v8 height variants sti
 
 I have ordered both variants of [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html) and will try them when they arrive. I want a compact route that can stay connected and fit inside my carrying case. A short data cable with low-profile angled/U-shaped plugs is the kind of solution I am trying; fit and useful length still need checking. [Parts and cable notes](docs/HARDWARE.md).
 
-## My v7 build
+## My v7 build — photos
 
-These spaces are for photographs of my **actual mounted v7**, separate from the CAD renders and untested v8 variants.
+Three presentation images based on my physically printed and installed **v7 prototype**, with their home backgrounds replaced by neutral studio-style backgrounds for privacy. The v8 CAD variants pictured elsewhere are **not** physical test results.
 
-| Installed view | Underside & SSD | Side profile & feet |
+| Installed profile | Samsung T7 and USB-C cable | Underside — vented riser |
 | :---: | :---: | :---: |
-| ![v7 installed-view photo placeholder](assets/photos/v07/installed.jpg) | ![v7 underside photo placeholder](assets/photos/v07/underside.jpg) | ![v7 side-profile photo placeholder](assets/photos/v07/side-profile.jpg) |
+| ![MacBook Air M4 resting on the white rear riser, side profile](assets/photos/v07/installed.jpg) | ![Close-up of the Samsung T7 in the riser and the short USB-C cable](assets/photos/v07/ssd-detail.jpg) | ![Square underside view of the white vented riser mounted near the rear long edge of the MacBook](assets/photos/v07/underside.jpg) |
+| The rear riser houses the SSD without mounting anything to the display. | The T7 sits inside the printed slot, connected through a short low-profile USB-C cable. | The printed shell has elongated ventilation slots and sits along the laptop's **long rear edge**. |
+
+**Important v7 fit note:** the two **front rubber feet nearest the user (trackpad side)** are outside these crops. In the actual v7 assembly I added approximately **2 mm shims beneath both front feet**, because the original raised rear pads (including tape thickness) left them hovering above the desk and the laptop rocked. With the shims it sits steadily in my use. The v8 lower-pad variants are intended to address this, but still require a physical fit test.
+
+*These are edited presentation images, not dimensionally accurate CAD drawings. See [the geometry audit](docs/GEOMETRY_AUDIT.md) and [fit notes](docs/FIT_AND_ASSEMBLY.md) for measurements and test limitations.*
 
 ## If you print one, I would appreciate your feedback
 

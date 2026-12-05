@@ -1,5 +1,11 @@
 # Changelog
 
+## Photo gallery — 2026-12-05
+
+- Added three privacy-edited, neutral-background presentation images of the physical v7 setup to the English and Italian README.
+- Documented that the two user-side/front rubber feet (outside the photo crops) use approximately 2 mm shims to correct v7 rocking.
+- Kept the v8 reduced-pad models labelled as untested.
+
 ## CAD documentation audit — 2026-11-25
 
 - Replaced illustrative images with direct renders of the original STL files.

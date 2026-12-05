@@ -59,13 +59,18 @@ La **v7 con gli spessori anteriori è il montaggio che uso attualmente**. Le var
 
 Ho ordinato entrambe le varianti di [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html) e le proverò appena arrivano. Vorrei un percorso compatto, da lasciare collegato anche quando ripongo il Mac nella custodia. Sto provando questa soluzione: cavo dati corto e connettori angolati/a U poco sporgenti; ingombro e lunghezza utile sono ancora da verificare. [Componenti e cavo](docs/HARDWARE.md).
 
-## Il mio montaggio v7
+## Il mio montaggio v7 — fotografie
 
-Questi spazi sono per le fotografie della **v7 realmente montata**, distinte dai render CAD e dalle varianti v8 ancora da provare.
+Tre immagini di presentazione basate sul **prototipo v7 realmente stampato e montato**, con lo sfondo domestico sostituito da uno neutro per ragioni di privacy. Le varianti CAD v8 mostrate altrove **non** sono ancora state collaudate fisicamente.
 
-| Vista del montaggio | Fondo e SSD | Profilo e piedini |
+| Profilo montato | Samsung T7 e cavo USB-C | Fondo — riser ventilato |
 | :---: | :---: | :---: |
-| ![Spazio per la foto del montaggio v7](assets/photos/v07/installed.jpg) | ![Spazio per la foto del fondo v7](assets/photos/v07/underside.jpg) | ![Spazio per la foto del profilo v7](assets/photos/v07/side-profile.jpg) |
+| ![MacBook Air M4 appoggiato sul raiser posteriore bianco, vista laterale](assets/photos/v07/installed.jpg) | ![Dettaglio del Samsung T7 inserito nella sede e del cavo USB-C corto](assets/photos/v07/ssd-detail.jpg) | ![Vista quadrata del fondo con il supporto bianco ventilato sul lato posteriore lungo del MacBook](assets/photos/v07/underside.jpg) |
+| Il supporto posteriore ospita l'SSD senza appesantire lo schermo. | Il T7 è inserito nella sede stampata e collegato con un cavo USB-C corto e poco sporgente. | Le feritoie lasciano libera parte della superficie; il riser segue il **lato lungo posteriore** del computer. |
+
+**Nota importante sulla v7:** i due **piedini anteriori più vicini all'utilizzatore (lato trackpad)** non sono visibili in queste immagini. Nel montaggio reale ho aggiunto **spessori di circa 2 mm sotto entrambi**, perché i due appoggi posteriori rialzati della v7 (insieme allo spessore del biadesivo) lasciavano i piedini anteriori sollevati e il Mac oscillava. Con gli spessori è stabile nel mio utilizzo. Le varianti v8 con appoggi ribassati mirano a correggere il problema, ma devono ancora essere verificate fisicamente.
+
+*Immagini di presentazione rielaborate, non disegni CAD dimensionalmente fedeli. Per le misure e i limiti delle prove vedi [l'audit geometrico](docs/GEOMETRY_AUDIT.md) e [le note di montaggio](docs/FIT_AND_ASSEMBLY.md).*
 
 ## Se lo stampi, mi farebbe piacere un riscontro
 
