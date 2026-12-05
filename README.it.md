@@ -57,7 +57,7 @@ La **v7 con gli spessori anteriori è il montaggio che uso attualmente**. Le var
 
 ## Un cavo che non intralci
 
-Ho ordinato entrambe le varianti di [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html) e le proverò appena arrivano. Vorrei un percorso compatto, da lasciare collegato anche quando ripongo il Mac nella custodia. Sto provando questa soluzione: cavo dati corto e connettori angolati/a U poco sporgenti; ingombro e lunghezza utile sono ancora da verificare. [Componenti e cavo](docs/HARDWARE.md).
+Ho acquistato due lunghezze di [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html). **Quello che si adatta al mio attuale montaggio MacBook Air M4 / Samsung T7 / v7 è il più lungo dei due.** Le lunghezze esatte ordinate sono ancora da annotare qui. La prova nella custodia e le prestazioni di trasferimento dati non sono ancora documentate. [Componenti e cavo](docs/HARDWARE.md).
 
 ## Il mio montaggio v7 — fotografie
 

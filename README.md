@@ -57,7 +57,7 @@ The **v7 with front-foot shims is my current setup**. The v8 height variants sti
 
 ## A cable that stays out of the way
 
-I have ordered both variants of [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html) and will try them when they arrive. I want a compact route that can stay connected and fit inside my carrying case. A short data cable with low-profile angled/U-shaped plugs is the kind of solution I am trying; fit and useful length still need checking. [Parts and cable notes](docs/HARDWARE.md).
+I bought two lengths of [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html). **The longer of the two is the one that fits my current MacBook Air M4 / Samsung T7 / v7 mounting.** The exact ordered lengths still need to be recorded here. Carrying-case fit and data-transfer performance remain undocumented. [Parts and cable notes](docs/HARDWARE.md).
 
 ## My v7 build — photos
 

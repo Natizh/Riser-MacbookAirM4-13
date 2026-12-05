@@ -14,7 +14,11 @@ I printed the riser and flat positioning jig on a **Creality K2 Plus**, using Hy
 
 I mounted the riser using double-sided tape only on its two raised lateral pads; the tape I used is stated to resist up to 40 °C.
 
-After mounting it, the **two front feet on the trackpad side no longer touched the desk**. Resting my hands near the front edge made the laptop rock. I added small shims of roughly **2 mm beneath each of those two feet**. With both shims fitted, the laptop is stable in my everyday use; this is the v7 setup I currently use. The photo slots are reserved for this physical build.
+After mounting it, the **two front feet on the trackpad side no longer touched the desk**. Resting my hands near the front edge made the laptop rock. I added small shims of roughly **2 mm beneath each of those two feet**. With both shims fitted, the laptop is stable in my everyday use; this is the v7 setup I currently use. The three-image presentation gallery documents this physical v7 build, with backgrounds edited for privacy.
+
+## Cable fit update — 2026-12-05
+
+I bought two lengths of the linked short USB-C cable. The longer of the two fits my current MacBook Air M4 / Samsung T7 / v7 mounting. Exact ordered lengths, carrying-case fit and data-transfer performance have not yet been recorded.
 
 ## v8 — a family of height experiments
 

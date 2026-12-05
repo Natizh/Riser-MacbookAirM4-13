@@ -9,6 +9,6 @@
 | −2 mm variant | Its pad planes are effectively flush with the central roof; it does not preserve the reference's 2 mm raised step. |
 | Jig | v7 needed tape. The upright guides, with/without rear stops, need physical fit checks. |
 | Attachment | v7 uses double-sided tape only on the raised lateral pads. The stated 40 °C tape rating is not a measured assembly temperature. |
-| Cable | Both variants ordered; arrival, connector clearance and carrying-case fit still pending. |
-| Images | Direct renders show their named CAD/STL variants. Real-build photo slots remain v7. |
+| Cable | Two lengths purchased; the longer of the two fits the current M4/T7/v7 mounting. Exact ordered lengths, carrying-case fit and data-transfer performance remain undocumented. |
+| Images | Direct renders show their named CAD/STL variants. The three-image presentation gallery is based on the physical v7 build, with backgrounds edited for privacy; it is not evidence of physical v8 tests. |
 | Public CAD release | Original MakerWorld attribution and redistribution terms still need checking. |

@@ -4,7 +4,7 @@ I started with a storage problem: I wanted my external SSD to travel with the la
 
 ## Storage under the laptop
 
-Mounting the T7 under the Mac avoids adding its mass to the display and hinges. I chose that arrangement for everyday use and expected durability, without a comparative hinge-wear test. Both variants of the linked short cable have been ordered; their installed fit is still untested.
+Mounting the T7 under the Mac avoids adding its mass to the display and hinges. I chose that arrangement for everyday use and expected durability, without a comparative hinge-wear test. I bought two lengths of the linked short cable; the longer of the two fits my current M4/T7/v7 mounting. The exact ordered lengths and carrying-case fit still need to be documented.
 
 ## Other laptops with the same published size
 

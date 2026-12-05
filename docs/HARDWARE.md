@@ -1,13 +1,13 @@
 # Parts & compact cable routing
 
-I want the SSD and cable to stay with the Mac, including when I put it away. This is the setup I am working toward, with the untested details kept visible.
+I want the SSD and cable to stay with the Mac, including when I put it away. The longer of the two cable lengths I bought fits my current v7 mounting; the remaining checks are listed below.
 
 | Part | My choice / status |
 | --- | --- |
 | Laptop | MacBook Air 13-inch M4 (2025). |
 | SSD | Samsung Portable SSD T7, 2 TB; fitted in my v7 print. |
 | Holder | My current v7 setup is stable with roughly 2 mm shims under both front feet on the trackpad side. The v8 −1, −1.5 and −2 mm height variants remain untested; all retain about 4.40° support slope. |
-| Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), both variants ordered and awaiting delivery. I will test both before choosing which to leave connected; exact lengths and connector dimensions will be recorded after arrival. |
+| Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), bought in two lengths. **The longer of the two fits my current M4/T7/v7 mounting.** The exact ordered lengths and connector dimensions are not yet recorded. |
 | Attachment | My v7 build uses double-sided tape only on the two lateral contact pads. The tape's stated heat resistance is up to **40 °C**; brand and thickness are not recorded here. |
 | Carrying case | Check my actual case with the riser, SSD and cable fitted; no universal fit claim. |
 
@@ -18,7 +18,9 @@ I want the SSD and cable to stay with the Mac, including when I put it away. Thi
 - **Enough slack to avoid tension**, without a loose loop that catches on the case.
 - **USB 3.2 Gen 2 / 10 Gbps data support or better** to match the T7's interface. Samsung specifies this in the [T7 manual](https://download.semiconductor.samsung.com/resources/user-manual/samsung_portable_ssd_t7_user_manual_english.pdf); a charging-power figure alone does not establish data speed.
 
-I have bought both cable variants and will compare them when they arrive. Neither is fit-tested in this assembly yet. I will compare useful reach, connector protrusion, connection reliability and fit inside my carrying case. The listing's headline speed and power figures are not measured results.
+## Cable fit update — 2026-12-05
+
+I bought two cable lengths, and the longer of the two is the one that fits my current MacBook Air M4 / Samsung T7 / v7 mounting. The exact ordered lengths and connector measurements still need to be recorded so that someone else can identify the same option. Transfer-speed measurements, long-term connection reliability and fit inside my carrying case remain undocumented. The listing's headline speed and power figures are not measured results.
 
 ## Route and carrying-case fit
 
@@ -26,4 +28,4 @@ My intended route keeps the cable close to the Mac's side and the rear holder, w
 
 ## Photos to add
 
-I still need the exact product photo and a photo of the actual installed route. The useful proof will be the mounted cable and the complete assembly fitting inside my case, rather than the product picture alone. My planned v7 underside photo should show the cable route once fitted.
+The [v7 gallery](../README.md) already includes an installed view, an SSD/cable close-up and an underside view. These are presentation images with their backgrounds edited for privacy. A photo of the exact ordered cable option, its dimensions, and the complete assembly inside my actual case would complete the fit record.

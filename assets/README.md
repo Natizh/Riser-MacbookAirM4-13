@@ -13,4 +13,4 @@ All current CAD images are direct Blender renders of original supplied STL files
 
 The [manifest](render-manifest.json) records input and image hashes. The [audit](../docs/GEOMETRY_AUDIT.md) compares the actual height variants.
 
-`photos/v07/` contains the three clearly labelled placeholders for future real-build v7 photos. Those remain separate from all CAD renders. The previous generated hero illustrations and schematic image set have been removed from the live presentation.
+`photos/v07/` contains the three presentation images used in both READMEs: `installed.jpg`, `ssd-detail.jpg` and `underside.jpg`. They are based on the physical v7 build, with home backgrounds replaced by neutral backgrounds for privacy. They remain separate from the CAD renders and do not establish dimensions or a physical v8 fit. See the [photo notes](photos/v07/README.md). The previous generated hero illustrations and schematic image set have been removed from the live presentation.

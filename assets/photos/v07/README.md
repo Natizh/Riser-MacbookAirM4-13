@@ -1,11 +1,13 @@
 # Photos of my v7 build
 
-The README already displays these three image files. They currently contain clearly labelled placeholders. Replace the matching file with a real JPEG **using the same name** and both language versions of the README will update automatically.
+Both language versions of the README display the three presentation images listed below. They are based on the physical v7 prototype; the home backgrounds were replaced by neutral backgrounds for privacy. They are not dimensionally accurate CAD drawings or evidence of physical v8 tests.
 
-| Filename | Planned photo |
+| Filename | Published gallery view |
 | --- | --- |
-| `installed.jpg` | Whole MacBook with the v7 riser and SSD mounted. |
-| `underside.jpg` | Underside, T7 holder, the two lateral pads with double-sided tape, and actual short-cable route once fitted. |
-| `side-profile.jpg` | Side-on view of the riser and front-foot contact; show any shims. |
+| `installed.jpg` | Installed side/profile view of the MacBook and v7 riser. |
+| `ssd-detail.jpg` | Close-up of the Samsung T7 and USB-C cable. |
+| `underside.jpg` | Underside view of the white vented riser along the laptop's long rear edge. |
 
-All three are explicitly **v7** photos. Keep that version label when replacing the placeholders. Do not use a CAD render here as evidence of a physical print. Landscape photos with a similar aspect ratio (8:5) will keep the table tidy.
+The two front feet nearest the user, on the trackpad side, are outside the published crops. The actual v7 assembly uses approximately **2 mm shims beneath both front feet** to correct rocking. A dedicated side view showing this contact would add useful evidence.
+
+`side-profile.jpg` is a separate legacy photo slot and is not one of the three images in the current README gallery. Keep the **v7** version label when adding or replacing build photos, and keep presentation edits disclosed.

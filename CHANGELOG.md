@@ -1,5 +1,11 @@
 # Changelog
 
+## Cable fit update — 2026-12-05
+
+- Recorded that two cable lengths were purchased and the longer of the two fits the current MacBook Air M4 / Samsung T7 / v7 mounting.
+- Replaced outdated awaiting-delivery notes in both READMEs and the active hardware, design and open-check notes. Exact ordered lengths, carrying-case fit and data-transfer performance remain undocumented.
+- Updated stale photo-placeholder notes to reflect the published three-image v7 presentation gallery.
+
 ## Photo gallery — 2026-12-05
 
 - Added three privacy-edited, neutral-background presentation images of the physical v7 setup to the English and Italian README.
