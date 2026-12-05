@@ -1,15 +1,15 @@
 # Parts & compact cable routing
 
-I want the SSD and cable to stay with the Mac, including when I put it away. The longer of the two cable lengths I bought fits my current v7 mounting; the remaining checks are listed below.
+My current v7 setup fits in my own carrying case with the riser, SSD and cable left attached. The cable is the longer purchased option, labelled **“Long model”** in the seller's diagram.
 
 | Part | My choice / status |
 | --- | --- |
 | Laptop | MacBook Air 13-inch M4 (2025). |
-| SSD | Samsung Portable SSD T7, 2 TB; fitted in my v7 print. |
+| SSD | Samsung Portable SSD T7, 2 TB; fitted in my v7 print and removable without detaching the riser from the Mac. |
 | Holder | My current v7 setup is stable with roughly 2 mm shims under both front feet on the trackpad side. The v8 −1, −1.5 and −2 mm height variants remain untested; all retain about 4.40° support slope. |
-| Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), bought in two lengths. **The longer of the two fits my current M4/T7/v7 mounting.** The exact ordered lengths and connector dimensions are not yet recorded. |
+| Cable | [AliExpress item 1005009065780108](https://it.aliexpress.com/item/1005009065780108.html), bought in both lengths. **“Long model” fits my current M4/T7/v7 mounting.** The seller's diagram labels a 57 mm longitudinal body dimension, with additional 12 mm and 8.5 mm dimensions as described below. |
 | Attachment | My v7 build uses double-sided tape only on the two lateral contact pads. The tape's stated heat resistance is up to **40 °C**; brand and thickness are not recorded here. |
-| Carrying case | Check my actual case with the riser, SSD and cable fitted; no universal fit claim. |
+| Carrying case | My own case accepts the Mac with the v7 riser, T7 and cable left attached. This is a result for my actual setup and case. |
 
 ## What I would look for in a similar cable
 
@@ -20,12 +20,20 @@ I want the SSD and cable to stay with the Mac, including when I put it away. The
 
 ## Cable fit update — 2026-12-05
 
-I bought two cable lengths, and the longer of the two is the one that fits my current MacBook Air M4 / Samsung T7 / v7 mounting. The exact ordered lengths and connector measurements still need to be recorded so that someone else can identify the same option. Transfer-speed measurements, long-term connection reliability and fit inside my carrying case remain undocumented. The listing's headline speed and power figures are not measured results.
+I bought both cable lengths. The fitting option is the grey **“Long model”** shown in the seller screenshot supplied on 2026-12-05.
+
+| Seller diagram label | Dimension shown |
+| --- | --- |
+| Longitudinal dimension above the main body | **57 mm**, between the extension lines; the plug tip projects beyond the left line. |
+| Width in the top view | **12 mm**. |
+| Dimension beside the U-shaped return in the side view | **8.5 mm**, reproduced as labelled without assuming it is the internal clearance. |
+
+These are dimensions from the seller's drawing, not my caliper measurements. The shorter option's dimensions are not recorded here. The listing advertises USB4 / 40 Gbps and PD 240 W; I have not benchmarked those claims. Long-term connection reliability also remains unmeasured.
 
 ## Route and carrying-case fit
 
-My intended route keeps the cable close to the Mac's side and the rear holder, with the plugs seated naturally. Before calling it a leave-connected setup, I want to check that the lid and adjacent ports remain usable, and that sliding the assembly into my case does not pinch the cable or press sideways on either plug.
+I am still using **v7 with the roughly 2 mm front-foot shims**. The Mac fits inside my actual carrying case with the riser, SSD and Long-model cable left attached, so I can put it away without disconnecting the SSD. I can also slide the T7 out of the holder while leaving the riser fixed to the Mac. These are owner-confirmed observations for this v7 setup; the reduced-height v8 variants remain physically untested.
 
-## Photos to add
+## Gallery and product reference
 
-The [v7 gallery](../README.md) already includes an installed view, an SSD/cable close-up and an underside view. These are presentation images with their backgrounds edited for privacy. A photo of the exact ordered cable option, its dimensions, and the complete assembly inside my actual case would complete the fit record.
+The [v7 gallery](../README.md) includes an installed view, an SSD/cable close-up and an underside view. These are presentation images with their backgrounds edited for privacy. The cable option and drawing dimensions above come from the supplied seller screenshot; carrying-case fit and SSD removal are confirmed by my own use.

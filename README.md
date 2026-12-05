@@ -57,7 +57,9 @@ The **v7 with front-foot shims is my current setup**. The v8 height variants sti
 
 ## A cable that stays out of the way
 
-I bought two lengths of [this short USB-C cable](https://it.aliexpress.com/item/1005009065780108.html). **The longer of the two is the one that fits my current MacBook Air M4 / Samsung T7 / v7 mounting.** The exact ordered lengths still need to be recorded here. Carrying-case fit and data-transfer performance remain undocumented. [Parts and cable notes](docs/HARDWARE.md).
+I bought both lengths of [this short U-shaped USB-C cable](https://it.aliexpress.com/item/1005009065780108.html). **The “Long model” is the one that fits my current MacBook Air M4 / Samsung T7 / v7 mounting.** The seller's diagram labels a **57 mm longitudinal body dimension**; this is a listing dimension, not my own measurement.
+
+I can put the Mac in **my carrying case with the riser, SSD and cable left attached**. I can also **slide the T7 out without detaching the riser from the Mac**. I am still using v7 with the front-foot shims; these results do not establish a fit for v8. [Parts, cable dimensions and fit notes](docs/HARDWARE.md).
 
 ## My v7 build — photos
 

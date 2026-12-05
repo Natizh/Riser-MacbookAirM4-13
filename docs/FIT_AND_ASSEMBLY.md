@@ -10,6 +10,16 @@ After mounting the riser, the **two front feet on the trackpad side stayed above
 
 This result prompted v8's lower lateral pads. I had not included double-sided tape thickness in the initial sizing, so excessive combined pad-and-tape height is one possible contributor. Its effect has not been isolated; the modified heights are still untested.
 
+## Daily-use checks confirmed on v7 — 2026-12-05
+
+I am still using the **v7 riser with roughly 2 mm shims beneath the two front feet**.
+
+- The **“Long model”** of the linked U-shaped USB-C cable fits my MacBook Air M4 / Samsung T7 mounting. The seller-labelled longitudinal body dimension is 57 mm; [full dimension notes](HARDWARE.md).
+- The complete setup fits in **my own carrying case with the riser, SSD and cable left attached**.
+- I can **slide the T7 out without detaching the riser from the Mac**.
+
+These observations apply to my current v7 assembly. The reduced-height v8 variants still need their own physical tests.
+
 ## Identify the file first
 
 The reference has about 2 mm of raised step; v8 −1 / −1.5 / −2 mm leave about 1 / 0.5 / 0 mm. All retain roughly 4.40° support slope. The combined 3MF is specifically the **−2 mm TEST** option.

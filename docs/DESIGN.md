@@ -4,7 +4,7 @@ I started with a storage problem: I wanted my external SSD to travel with the la
 
 ## Storage under the laptop
 
-Mounting the T7 under the Mac avoids adding its mass to the display and hinges. I chose that arrangement for everyday use and expected durability, without a comparative hinge-wear test. I bought two lengths of the linked short cable; the longer of the two fits my current M4/T7/v7 mounting. The exact ordered lengths and carrying-case fit still need to be documented.
+Mounting the T7 under the Mac avoids adding its mass to the display and hinges. I chose that arrangement for everyday use and expected durability, without a comparative hinge-wear test. I bought both lengths of the linked short cable and use the **“Long model”**, with a seller-labelled 57 mm longitudinal body dimension. My current M4/T7/v7 assembly fits inside my own carrying case with the SSD and cable left attached. The T7 can also be slid out without detaching the riser from the Mac. [Cable dimensions and fit record](HARDWARE.md).
 
 ## Other laptops with the same published size
 

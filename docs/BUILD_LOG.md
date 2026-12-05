@@ -18,7 +18,9 @@ After mounting it, the **two front feet on the trackpad side no longer touched t
 
 ## Cable fit update — 2026-12-05
 
-I bought two lengths of the linked short USB-C cable. The longer of the two fits my current MacBook Air M4 / Samsung T7 / v7 mounting. Exact ordered lengths, carrying-case fit and data-transfer performance have not yet been recorded.
+I bought both lengths of the linked short U-shaped USB-C cable. I use the **“Long model”**; the supplied seller diagram labels a 57 mm longitudinal body dimension, a 12 mm top-view width and an 8.5 mm dimension beside the U-return. These are drawing dimensions, not my own measurements. See [the cable notes](HARDWARE.md).
+
+I confirmed that I am still using **v7 with the front-foot shims**, that the Mac fits inside my own case with the riser, T7 and cable left attached, and that the SSD can slide out without detaching the riser from the Mac. Transfer speed and long-term connection reliability have not been measured.
 
 ## v8 — a family of height experiments
 

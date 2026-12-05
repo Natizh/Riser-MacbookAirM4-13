@@ -1,5 +1,12 @@
 # Changelog
 
+## Daily-use fit confirmed — 2026-12-05
+
+- Identified the fitting cable as the grey **“Long model”** from the supplied seller screenshot. Recorded the seller-labelled 57 mm body dimension, 12 mm top-view width and 8.5 mm side-view dimension, separately from physical measurements or performance tests.
+- Confirmed continued use of v7 with the front-foot shims; the reduced-height v8 variants remain untested.
+- Confirmed that the Mac fits in the owner's actual carrying case with riser, SSD and cable left attached.
+- Confirmed that the T7 can be removed without detaching the riser from the Mac.
+
 ## Cable fit update — 2026-12-05
 
 - Recorded that two cable lengths were purchased and the longer of the two fits the current MacBook Air M4 / Samsung T7 / v7 mounting.

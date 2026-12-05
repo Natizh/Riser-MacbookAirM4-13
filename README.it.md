@@ -57,7 +57,9 @@ La **v7 con gli spessori anteriori è il montaggio che uso attualmente**. Le var
 
 ## Un cavo che non intralci
 
-Ho acquistato due lunghezze di [questo cavo USB-C corto](https://it.aliexpress.com/item/1005009065780108.html). **Quello che si adatta al mio attuale montaggio MacBook Air M4 / Samsung T7 / v7 è il più lungo dei due.** Le lunghezze esatte ordinate sono ancora da annotare qui. La prova nella custodia e le prestazioni di trasferimento dati non sono ancora documentate. [Componenti e cavo](docs/HARDWARE.md).
+Ho acquistato entrambe le misure di [questo cavo USB-C corto a U](https://it.aliexpress.com/item/1005009065780108.html). **La variante che si adatta al mio attuale montaggio MacBook Air M4 / Samsung T7 / v7 è la “Long model”, la più lunga.** Il diagramma del venditore indica una **quota longitudinale del corpo di 57 mm**: è una quota dell'inserzione, non una mia misura.
+
+Il Mac entra nella **mia custodia con riser, SSD e cavo sempre collegati**. Posso anche **sfilare il T7 senza staccare il supporto dal Mac**. Sto ancora usando la v7 con gli spessori anteriori; queste prove non confermano il montaggio della v8. [Componenti, quote del cavo e prove di montaggio](docs/HARDWARE.md).
 
 ## Il mio montaggio v7 — fotografie
 
